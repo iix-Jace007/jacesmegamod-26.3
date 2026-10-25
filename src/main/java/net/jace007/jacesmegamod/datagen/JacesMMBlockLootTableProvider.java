@@ -22,6 +22,9 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_STAIRS.get());
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_STAIRS.get());
         dropSelf(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG_STAIRS.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_STAIRS.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_LOG_STAIRS.get());
+        dropSelf(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_STAIRS.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_STAIRS.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_LOG_STAIRS.get());
         dropSelf(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG_STAIRS.get());
@@ -29,6 +32,9 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
         add(JacesMMBlocks.ATOWN_TRUMPHWOOD_SLAB.get(), this ::createSlabItemTable);
         add(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_SLAB.get(), this::createSlabItemTable);
         add(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG_SLAB.get(), this::createSlabItemTable);
+        add(JacesMMBlocks.AARON_MULBERRY_SLAB.get(), this ::createSlabItemTable);
+        add(JacesMMBlocks.AARON_MULBERRY_LOG_SLAB.get(), this::createSlabItemTable);
+        add(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_SLAB.get(), this::createSlabItemTable);
         add(JacesMMBlocks.AGRABAH_CEDAR_SLAB.get(), this ::createSlabItemTable);
         add(JacesMMBlocks.AGRABAH_CEDAR_LOG_SLAB.get(), this::createSlabItemTable);
         add(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG_SLAB.get(), this::createSlabItemTable);
@@ -41,6 +47,14 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_FENCE_GATE.get());
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_TRAPDOOR.get());
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_TRAPDOOR.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_PRESSUREPLATE.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_BUTTON.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_FENCE.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_FENCE_GATE.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE_GATE.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_TRAPDOOR.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_LOG_TRAPDOOR.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_PRESSUREPLATE.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_BUTTON.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_FENCE.get());
@@ -51,12 +65,17 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_LOG_TRAPDOOR.get());
 
         add(JacesMMBlocks.ATOWN_TRUMPHWOOD_DOOR.get(), this::createDoorTable);
+        add(JacesMMBlocks.AARON_MULBERRY_DOOR.get(), this::createDoorTable);
         add(JacesMMBlocks.AGRABAH_CEDAR_DOOR.get(), this::createDoorTable);
 
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG.get());
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_WOOD.get());
         dropSelf(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get());
         dropSelf(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_WOOD.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_LOG.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_WOOD.get());
+        dropSelf(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get());
+        dropSelf(JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_LOG.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_WOOD.get());
         dropSelf(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get());
@@ -64,14 +83,21 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS.get());
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_PLANKS.get());
+        dropSelf(JacesMMBlocks.AARON_MULBERRY_SAPLING.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.get());
         dropSelf(JacesMMBlocks.AGRABAH_CEDAR_SAPLING.get());
 
         add(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES.get(), block -> createLeavesDrops(block,
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+        add(JacesMMBlocks.AARON_MULBERRY_LEAVES.get(), block -> createLeavesDrops(block,
+                JacesMMBlocks.AARON_MULBERRY_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
         add(JacesMMBlocks.AGRABAH_CEDAR_LEAVES.get(), block -> createLeavesDrops(block,
                 JacesMMBlocks.AGRABAH_CEDAR_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
-        // add(ModBlocks.POTTED_DRIFTWOOD_SAPLING.get(), createPotFlowerItemTable(ModBlocks.DRIFTWOOD_SAPLING));
+
+        // add(JacesMMblocks.POTTED_ATOWN_TRUMPHWOOD_SAPLING.get(), createPotFlowerItemTable(JacesMMblocks.ATOWN_TRUMPHWOOD_SAPLING));
+        // add(JacesMMblocks.POTTED_AARON_MULBERRY.get(), createPotFlowerItemTable(JacesMMblocks.AARON_MULBERRY_SAPLING));
+        // add(JacesMMblocks.POTTED_AGRABAH_CEDAR_SAPLING.get(), createPotFlowerItemTable(JacesMMblocks.AGRABAH_CEDAR_SAPLING));
 
     }
 

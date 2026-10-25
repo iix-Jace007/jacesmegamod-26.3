@@ -32,7 +32,7 @@ public class JacesMMBlocks {
             properties -> new Block(properties.strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
-    // ATown Trumphwood
+    // A-Town Trumphwood
     public static final DeferredBlock<Block> ATOWN_TRUMPHWOOD_LOG = registerBlock("atown_trumphwood_log",
             properties -> new JacesFRPBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
     public static final DeferredBlock<Block> STRIPPED_ATOWN_TRUMPHWOOD_LOG = registerBlock("stripped_atown_trumphwood_log",
@@ -82,6 +82,53 @@ public class JacesMMBlocks {
             properties -> new SaplingBlock(JacesMMTreeGrower.ATOWN_TRUMPHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
 
     // Aaron Mulberry
+    public static final DeferredBlock<Block> AARON_MULBERRY_LOG = registerBlock("aaron_mulberry_log",
+            properties -> new JacesFRPBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+    public static final DeferredBlock<Block> STRIPPED_AARON_MULBERRY_LOG = registerBlock("stripped_aaron_mulberry_log",
+            properties -> new JacesFRPBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG)));
+    public static final DeferredBlock<Block> AARON_MULBERRY_WOOD = registerBlock("aaron_mulberry_wood",
+            properties -> new JacesFRPBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+    public static final DeferredBlock<Block> STRIPPED_AARON_MULBERRY_WOOD = registerBlock("stripped_aaron_mulberry_wood",
+            properties -> new JacesFRPBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG)));
+    public static final DeferredBlock<Block> AARON_MULBERRY_PLANKS = registerBlock("aaron_mulberry_planks",
+            properties -> new JacesMMPlanks(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)));
+    public static final DeferredBlock<StairBlock> AARON_MULBERRY_STAIRS = registerBlock("aaron_mulberry_stairs",
+            properties -> new StairBlock(JacesMMBlocks.AARON_MULBERRY_PLANKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS)));
+    public static final DeferredBlock<StairBlock> AARON_MULBERRY_LOG_STAIRS = registerBlock("aaron_mulberry_log_stairs",
+            properties -> new StairBlock(JacesMMBlocks.AARON_MULBERRY_LOG.get().defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS)));
+    public static final DeferredBlock<StairBlock> STRIPPED_AARON_MULBERRY_LOG_STAIRS = registerBlock("stripped_aaron_mulberry_log_stairs",
+            properties -> new StairBlock(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get().defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS)));
+    public static final DeferredBlock<SlabBlock> AARON_MULBERRY_SLAB = registerBlock("aaron_mulberry_slab",
+            properties -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB)));
+    public static final DeferredBlock<SlabBlock> AARON_MULBERRY_LOG_SLAB = registerBlock("aaron_mulberry_log_slab",
+            properties -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB)));
+    public static final DeferredBlock<SlabBlock> STRIPPED_AARON_MULBERRY_LOG_SLAB = registerBlock("stripped_aaron_mulberry_log_slab",
+            properties -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB)));
+    public static final DeferredBlock<FenceBlock> AARON_MULBERRY_FENCE = registerBlock("aaron_mulberry_fence",
+            properties -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE)));
+    public static final DeferredBlock<FenceBlock> AARON_MULBERRY_LOG_FENCE = registerBlock("aaron_mulberry_log_fence",
+            properties -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE)));
+    public static final DeferredBlock<FenceGateBlock> AARON_MULBERRY_FENCE_GATE = registerBlock("aaron_mulberry_fence_gate",
+            properties -> new FenceGateBlock(WoodType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.DARK_OAK_FENCE_GATE)));
+    public static final DeferredBlock<FenceGateBlock> AARON_MULBERRY_LOG_FENCE_GATE = registerBlock("aaron_mulberry_log_fence_gate",
+            properties -> new FenceGateBlock(WoodType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.DARK_OAK_FENCE_GATE)));
+    public static final DeferredBlock<DoorBlock> AARON_MULBERRY_DOOR = registerBlock("aaron_mulberry_door",
+            properties -> new DoorBlock(BlockSetType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_DOOR)));
+    public static final DeferredBlock<TrapDoorBlock> AARON_MULBERRY_TRAPDOOR = registerBlock("aaron_mulberry_trapdoor",
+            properties -> new TrapDoorBlock(BlockSetType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_TRAPDOOR)));
+    public static final DeferredBlock<TrapDoorBlock> AARON_MULBERRY_LOG_TRAPDOOR = registerBlock("aaron_mulberry_log_trapdoor",
+            properties -> new TrapDoorBlock(BlockSetType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_TRAPDOOR)));
+    public static final DeferredBlock<ButtonBlock> AARON_MULBERRY_BUTTON = registerBlock("aaron_mulberry_button",
+            properties -> new ButtonBlock(BlockSetType.OAK, 15, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_BUTTON)));
+    public static final DeferredBlock<PressurePlateBlock> AARON_MULBERRY_PRESSUREPLATE = registerBlock("aaron_mulberry_pressureplate",
+            properties -> new PressurePlateBlock(BlockSetType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PRESSURE_PLATE)));
+    public static final DeferredBlock<Block> AARON_MULBERRY_LEAVES = registerBlock("aaron_mulberry_leaves",
+            properties -> new JacesMMLeaves(0.01f, ParticleTypes.CHERRY_LEAVES, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<Block> AARON_MULBERRY_SAPLING = registerBlock("aaron_mulberry_sapling",
+            properties -> new SaplingBlock(JacesMMTreeGrower.AARON_MULBERRY, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
     // Abby Cherry
     // Abyssal Mangrove
     // Ace Blackwood

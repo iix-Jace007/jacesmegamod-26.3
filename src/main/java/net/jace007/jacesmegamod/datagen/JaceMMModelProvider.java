@@ -28,6 +28,9 @@ public class JaceMMModelProvider extends ModelProvider {
         blockModels.woodProvider(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG.get())
                 .logWithHorizontal(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG.get())
                 .wood(JacesMMBlocks.ATOWN_TRUMPHWOOD_WOOD.get());
+        blockModels.woodProvider(JacesMMBlocks.AARON_MULBERRY_LOG.get())
+                .logWithHorizontal(JacesMMBlocks.AARON_MULBERRY_LOG.get())
+                .wood(JacesMMBlocks.AARON_MULBERRY_WOOD.get());
         blockModels.woodProvider(JacesMMBlocks.AGRABAH_CEDAR_LOG.get())
                 .logWithHorizontal(JacesMMBlocks.AGRABAH_CEDAR_LOG.get())
                 .wood(JacesMMBlocks.AGRABAH_CEDAR_WOOD.get());
@@ -35,20 +38,29 @@ public class JaceMMModelProvider extends ModelProvider {
         blockModels.woodProvider(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get())
                 .logWithHorizontal(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get())
                 .wood(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_WOOD.get());
+        blockModels.woodProvider(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get())
+                .logWithHorizontal(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get())
+                .wood(JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD.get());
         blockModels.woodProvider(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get())
                 .logWithHorizontal(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get())
                 .wood(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_WOOD.get());
 
         blockModels.createTrivialCube(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS.get());
+        blockModels.createTrivialCube(JacesMMBlocks.AARON_MULBERRY_PLANKS.get());
         blockModels.createTrivialCube(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.get());
 
         blockModels.createTintedLeaves(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES.get(),
+                TexturedModel.LEAVES, -2012265);
+        blockModels.createTintedLeaves(JacesMMBlocks.AARON_MULBERRY_LEAVES.get(),
                 TexturedModel.LEAVES, -2012265);
         blockModels.createTintedLeaves(JacesMMBlocks.AGRABAH_CEDAR_LEAVES.get(),
                 TexturedModel.LEAVES, -2012265);
 
         //blockModels.createPlantWithDefaultItem(JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING.get(),
         //        JacesMMBlocks.POTTED_ATOWN_TRUMPHWOOD_SAPLING.get(),
+        //        BlockModelGenerators.PlantType.NOT_TINTED));
+        // blockModels.createPlantWithDefaultItem(JacesMMBlocks.AARON_MULBERRY_SAPLING.get(),
+        //        JacesMMBlocks.POTTED_AARON_MULBERRY_SAPLING.get(),
         //        BlockModelGenerators.PlantType.NOT_TINTED));
         // blockModels.createPlantWithDefaultItem(JacesMMBlocks.AGRABAH_CEDAR_SAPLING.get(),
         //        JacesMMBlocks.POTTED_AGRABAH_CEDAR_SAPLING.get(),
@@ -63,6 +75,15 @@ public class JaceMMModelProvider extends ModelProvider {
                 .fenceGate(JacesMMBlocks.ATOWN_TRUMPHWOOD_FENCE_GATE.get())
                 .door(JacesMMBlocks.ATOWN_TRUMPHWOOD_DOOR.get())
                 .trapdoor(JacesMMBlocks.ATOWN_TRUMPHWOOD_TRAPDOOR.get());
+        blockModels.family(JacesMMBlocks.AARON_MULBERRY_PLANKS.get())
+                .stairs(JacesMMBlocks.AARON_MULBERRY_STAIRS.get())
+                .slab(JacesMMBlocks.AARON_MULBERRY_SLAB.get())
+                .pressurePlate(JacesMMBlocks.AARON_MULBERRY_PRESSUREPLATE.get())
+                .button(JacesMMBlocks.AARON_MULBERRY_BUTTON.get())
+                .fence(JacesMMBlocks.AARON_MULBERRY_FENCE.get())
+                .fenceGate(JacesMMBlocks.AARON_MULBERRY_FENCE_GATE.get())
+                .door(JacesMMBlocks.AARON_MULBERRY_DOOR.get())
+                .trapdoor(JacesMMBlocks.AARON_MULBERRY_TRAPDOOR.get());
         blockModels.family(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.get())
                 .stairs(JacesMMBlocks.AGRABAH_CEDAR_STAIRS.get())
                 .slab(JacesMMBlocks.AGRABAH_CEDAR_SLAB.get())
@@ -79,6 +100,12 @@ public class JaceMMModelProvider extends ModelProvider {
                 .fence(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_FENCE.get())
                 .fenceGate(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_FENCE_GATE.get())
                 .trapdoor(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_TRAPDOOR.get());
+        blockModels.family(JacesMMBlocks.AARON_MULBERRY_LOG.get())
+                .stairs(JacesMMBlocks.AARON_MULBERRY_LOG_STAIRS.get())
+                .slab(JacesMMBlocks.AARON_MULBERRY_LOG_SLAB.get())
+                .fence(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE.get())
+                .fenceGate(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE_GATE.get())
+                .trapdoor(JacesMMBlocks.AARON_MULBERRY_LOG_TRAPDOOR.get());
         blockModels.family(JacesMMBlocks.AGRABAH_CEDAR_LOG.get())
                 .stairs(JacesMMBlocks.AGRABAH_CEDAR_LOG_STAIRS.get())
                 .slab(JacesMMBlocks.AGRABAH_CEDAR_LOG_SLAB.get())
@@ -89,6 +116,9 @@ public class JaceMMModelProvider extends ModelProvider {
         blockModels.family(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get())
                 .stairs(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG_STAIRS.get())
                 .slab(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG_SLAB.get());
+        blockModels.family(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get())
+                .stairs(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_STAIRS.get())
+                .slab(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_SLAB.get());
         blockModels.family(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get())
                 .stairs(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG_STAIRS.get())
                 .slab(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG_SLAB.get());

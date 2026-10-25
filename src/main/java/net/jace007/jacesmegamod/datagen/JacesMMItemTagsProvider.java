@@ -21,6 +21,7 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
 
         tag(ItemTags.PLANKS)
                 .add(JaceMMItems.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.AARON_MULBERRY_PLANKS.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.asItem()));
 
         tag(ItemTags.LOGS_THAT_BURN)
@@ -28,6 +29,10 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
                 .add(JaceMMItems.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_WOOD.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_WOOD.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.AARON_MULBERRY_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.AARON_MULBERRY_WOOD.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.AGRABAH_CEDAR_LOG.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.AGRABAH_CEDAR_WOOD.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.asItem()))
@@ -38,6 +43,12 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
                 .add(JaceMMItems.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_WOOD.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_WOOD.asItem()));
+
+        tag(JacesMMTags.Items.AARON_MULBERRY_LOGS)
+                .add(JaceMMItems.getRK(JacesMMBlocks.AARON_MULBERRY_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.AARON_MULBERRY_WOOD.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD.asItem()));
 
         tag(JacesMMTags.Items.AGRABAH_CEDAR_LOGS)
                 .add(JaceMMItems.getRK(JacesMMBlocks.AGRABAH_CEDAR_LOG.asItem()))

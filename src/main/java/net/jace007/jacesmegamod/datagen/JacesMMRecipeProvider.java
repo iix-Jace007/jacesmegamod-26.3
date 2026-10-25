@@ -76,6 +76,48 @@ public class JacesMMRecipeProvider extends RecipeProvider {
                 .group("atown_trumphwood").save(output);
         pressurePlate(JacesMMBlocks.ATOWN_TRUMPHWOOD_PRESSUREPLATE.get(), JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS);
 
+        // AARON_MULBERRY
+        woodFromLogs(JacesMMBlocks.AARON_MULBERRY_WOOD, JacesMMBlocks.AARON_MULBERRY_LOG);
+        woodFromLogs(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG, JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG);
+        planksFromLog(JacesMMBlocks.AARON_MULBERRY_PLANKS, JacesMMTags.Items.AARON_MULBERRY_LOGS, 4);
+        stairBuilder(JacesMMBlocks.AARON_MULBERRY_STAIRS.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS))
+                .group("aaron_mulberry").save(output);
+        stairBuilder(JacesMMBlocks.AARON_MULBERRY_LOG_STAIRS.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_LOG.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_LOG.get()), has(JacesMMBlocks.AARON_MULBERRY_LOG))
+                .group("aaron_mulberry").save(output);
+        stairBuilder(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_STAIRS.get(), Ingredient.of(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get()), has(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG))
+                .group("aaron_mulberry").save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.AARON_MULBERRY_SLAB.get(), JacesMMBlocks.AARON_MULBERRY_PLANKS.get());
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.AARON_MULBERRY_LOG_SLAB.get(), JacesMMBlocks.AARON_MULBERRY_LOG.get());
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_SLAB.get(), JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG);
+        fenceBuilder(JacesMMBlocks.AARON_MULBERRY_FENCE.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS))
+                .group("aaron_mulberry").save(output);
+        fenceBuilder(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_LOG.get()), has(JacesMMBlocks.AARON_MULBERRY_LOG))
+                .group("aaron_mulberry").save(output);
+        fenceGateBuilder(JacesMMBlocks.AARON_MULBERRY_FENCE_GATE.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_PLANKS))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS))
+                .group("aaron_mulberry").save(output);
+        fenceGateBuilder(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE_GATE.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_LOG.get()), has(JacesMMBlocks.AARON_MULBERRY_LOG))
+                .group("aaron_mulberry").save(output);
+        doorBuilder(JacesMMBlocks.AARON_MULBERRY_DOOR.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS))
+                .group("aaron_mulberry").save(output);
+        trapdoorBuilder(JacesMMBlocks.AARON_MULBERRY_TRAPDOOR.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS))
+                .group("aaron_mulberry").save(output);
+        trapdoorBuilder(JacesMMBlocks.AARON_MULBERRY_LOG_TRAPDOOR.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_LOG.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_LOG.get()), has(JacesMMBlocks.AARON_MULBERRY_LOG))
+                .group("aaron_mulberry").save(output);
+        buttonBuilder(JacesMMBlocks.AARON_MULBERRY_BUTTON.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS))
+                .group("aaron_mulberry").save(output);
+        pressurePlate(JacesMMBlocks.AARON_MULBERRY_PRESSUREPLATE.get(), JacesMMBlocks.AARON_MULBERRY_PLANKS);
+
         // Agrabah Cedar
         woodFromLogs(JacesMMBlocks.AGRABAH_CEDAR_WOOD, JacesMMBlocks.AGRABAH_CEDAR_LOG);
         woodFromLogs(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG, JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG);

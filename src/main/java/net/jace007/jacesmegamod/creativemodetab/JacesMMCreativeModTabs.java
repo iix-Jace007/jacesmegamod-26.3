@@ -58,6 +58,28 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_BUTTON);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING);
 
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_LOG);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_WOOD);
+                        output.accept(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG);
+                        output.accept(JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_PLANKS);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_STAIRS);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_LOG_STAIRS);
+                        output.accept(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_STAIRS);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_SLAB);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_LOG_SLAB);
+                        output.accept(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG_SLAB);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_FENCE);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_FENCE_GATE);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE_GATE);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_DOOR);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_TRAPDOOR);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_LOG_TRAPDOOR);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_PRESSUREPLATE);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_BUTTON);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_SAPLING);
+
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_LOG);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_WOOD);
                         output.accept(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG);

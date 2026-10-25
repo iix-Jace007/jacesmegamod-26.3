@@ -35,6 +35,8 @@ public class JacesMMConfiguredFeatures {
             AGRABAH_CEDAR_KEY = registerKey("agrabah_cedar");
     public static final ResourceKey<ConfiguredFeature<?, ?>>
             ATOWN_TRUMPHWOOD_KEY = registerKey("atown_trumphwood");
+    public static final ResourceKey<ConfiguredFeature<?, ?>>
+            AARON_MULBERRY_KEY = registerKey("aaron_mulberry");
 
 
 
@@ -60,6 +62,13 @@ public class JacesMMConfiguredFeatures {
                 BlockStateProvider.simple(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG.get()),
                         new StraightTrunkPlacer(3, 4, 2),
                 BlockStateProvider.simple(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES.get()),
+                        new BlobFoliagePlacer(ConstantInt.of(1), ConstantInt.of(0), 1),
+                new TwoLayersFeatureSize(1, 0, 2),
+                BlockStateProvider.simple(Blocks.GRASS_BLOCK)).build());
+        register(context, AARON_MULBERRY_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(JacesMMBlocks.AARON_MULBERRY_LOG.get()),
+                        new StraightTrunkPlacer(3, 4, 2),
+                BlockStateProvider.simple(JacesMMBlocks.AARON_MULBERRY_LEAVES.get()),
                         new BlobFoliagePlacer(ConstantInt.of(1), ConstantInt.of(0), 1),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.simple(Blocks.GRASS_BLOCK)).build());
