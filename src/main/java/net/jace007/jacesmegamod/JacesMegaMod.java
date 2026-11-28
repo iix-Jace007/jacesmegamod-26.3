@@ -3,6 +3,7 @@ package net.jace007.jacesmegamod;
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
 import net.jace007.jacesmegamod.creativemodetab.JacesMMCreativeModTabs;
 import net.jace007.jacesmegamod.item.JaceMMItems;
+import net.jace007.jacesmegamod.worldgen.tree.JacesMMFoliagePlacerTypes;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -34,6 +35,7 @@ public class JacesMegaMod {
         JacesMMCreativeModTabs.register(modEventBus);
         JaceMMItems.register(modEventBus);
         JacesMMBlocks.register(modEventBus);
+        JacesMMFoliagePlacerTypes.FOLIAGE_PLACER_TYPES.register(modEventBus);
 
 
 

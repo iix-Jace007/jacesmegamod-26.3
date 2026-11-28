@@ -2,6 +2,7 @@ package net.jace007.jacesmegamod.datagen;
 
 import net.jace007.jacesmegamod.JacesMegaMod;
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
+import net.jace007.jacesmegamod.item.JaceMMItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -103,6 +104,25 @@ public class JacesMMBlockTagsProvider extends BlockTagsProvider {
                 .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_LOG_FENCE_GATE.get()))
                 .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_FENCE_GATE.get()))
                 .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_LOG_FENCE_GATE.get()));
+
+        tag(BlockTags.LEAVES)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_LEAVES.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_LEAVES.get()));
+
+        tag(BlockTags.PREVENTS_NEARBY_LEAF_DECAY)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_WOOD.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_WOOD.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_WOOD.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_WOOD.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_WOOD.get()));
 
 
     }

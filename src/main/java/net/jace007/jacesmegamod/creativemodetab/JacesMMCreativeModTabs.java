@@ -56,6 +56,7 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_TRAPDOOR);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_PRESSUREPLATE);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_BUTTON);
+                        output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING);
 
                         output.accept(JacesMMBlocks.AARON_MULBERRY_LOG);

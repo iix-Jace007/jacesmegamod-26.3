@@ -2,6 +2,7 @@ package net.jace007.jacesmegamod.worldgen;
 
 import net.jace007.jacesmegamod.JacesMegaMod;
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
+import net.jace007.jacesmegamod.worldgen.tree.JacesMMNarrowFoliagePlacer;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.Identifier;
@@ -48,27 +49,31 @@ public class JacesMMFeatures {
         //                BlockReplacement.replace(stoneReplaceables,
         //                        JacesMMBlocks.BALLOONITE_ORE.get().defaultBlockState())),7));
 
-        context.register(AGRABAH_CEDAR_KEY, new TreeFeature.Builder(
-                BlockStateProvider.of(JacesMMBlocks.AGRABAH_CEDAR_LOG.get()),
-                        new StraightTrunkPlacer(3, 4, 2),
-                BlockStateProvider.of(JacesMMBlocks.AGRABAH_CEDAR_LEAVES.get()),
-                        new BlobFoliagePlacer(ConstantInt.of(1), ConstantInt.of(0), 1),
-                new TwoLayersFeatureSize(1, 0, 2),
-                BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
         context.register(ATOWN_TRUMPHWOOD_KEY, new TreeFeature.Builder(
                 BlockStateProvider.of(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG.get()),
-                        new StraightTrunkPlacer(3, 4, 2),
+                new StraightTrunkPlacer(6, 0, 0),
                 BlockStateProvider.of(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES.get()),
-                        new BlobFoliagePlacer(ConstantInt.of(1), ConstantInt.of(0), 1),
+                new JacesMMNarrowFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
+
         context.register(AARON_MULBERRY_KEY, new TreeFeature.Builder(
                 BlockStateProvider.of(JacesMMBlocks.AARON_MULBERRY_LOG.get()),
-                        new StraightTrunkPlacer(3, 4, 2),
+                new StraightTrunkPlacer(8, 4, 3),
                 BlockStateProvider.of(JacesMMBlocks.AARON_MULBERRY_LEAVES.get()),
-                        new BlobFoliagePlacer(ConstantInt.of(1), ConstantInt.of(0), 1),
+                new BlobFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2), 4),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
+
+        context.register(AGRABAH_CEDAR_KEY, new TreeFeature.Builder(
+                BlockStateProvider.of(JacesMMBlocks.AGRABAH_CEDAR_LOG.get()),
+                        new StraightTrunkPlacer(8, 4, 3),
+                BlockStateProvider.of(JacesMMBlocks.AGRABAH_CEDAR_LEAVES.get()),
+                        new BlobFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2), 4),
+                new TwoLayersFeatureSize(1, 0, 2),
+                BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
+
+
 
     }
 

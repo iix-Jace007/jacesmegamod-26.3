@@ -8,11 +8,27 @@ import net.minecraft.world.level.block.grower.TreeGrower;
 import java.util.Optional;
 
 public class JacesMMTreeGrower {
-    public static final TreeGrower ATOWN_TRUMPHWOOD = new TreeGrower(JacesMegaMod.MOD_ID + ":atown_trumphwood",
-            WeightedList.of(JacesMMFeatures.ATOWN_TRUMPHWOOD_KEY), WeightedList.of(), WeightedList.of(), null);
-    public static final TreeGrower AARON_MULBERRY = new TreeGrower(JacesMegaMod.MOD_ID + ":aaron_mulberry",
-            WeightedList.of(JacesMMFeatures.AGRABAH_CEDAR_KEY), WeightedList.of(), WeightedList.of(), null);
-    public static final TreeGrower AGRABAH_CEDAR = new TreeGrower(JacesMegaMod.MOD_ID + ":agrabah_cedar",
-            WeightedList.of(JacesMMFeatures.AGRABAH_CEDAR_KEY), WeightedList.of(), WeightedList.of(), null);
+
+    public static final TreeGrower ATOWN_TRUMPHWOOD =
+            new TreeGrower(
+                    JacesMegaMod.MOD_ID + ":atown_trumphwood",
+                    WeightedList.of(JacesMMFeatures.ATOWN_TRUMPHWOOD_KEY),
+                    WeightedList.of(),
+                    WeightedList.of(),
+                    null);
+    public static final TreeGrower AARON_MULBERRY =
+            new TreeGrower(
+                    JacesMegaMod.MOD_ID + ":aaron_mulberry",
+                    WeightedList.of(JacesMMFeatures.AARON_MULBERRY_KEY),
+                    WeightedList.of(),
+                    WeightedList.of(),
+                    null);
+    public static final TreeGrower AGRABAH_CEDAR =
+            new TreeGrower(
+                    JacesMegaMod.MOD_ID + ":agrabah_cedar",
+                    WeightedList.of(JacesMMFeatures.AGRABAH_CEDAR_KEY),
+                    WeightedList.of(),
+                    WeightedList.of(),
+                    null);
 }
 
