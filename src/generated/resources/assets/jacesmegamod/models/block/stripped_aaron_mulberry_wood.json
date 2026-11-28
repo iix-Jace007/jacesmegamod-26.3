@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "jacesmegamod:block/stripped_aaron_mulberry_log",
+    "side": "jacesmegamod:block/stripped_aaron_mulberry_log"
+  }
+}

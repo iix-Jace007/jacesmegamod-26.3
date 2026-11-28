@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jacesmegamod:block/aaron_mulberry_leaves",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2012265
+      }
+    ]
+  }
+}

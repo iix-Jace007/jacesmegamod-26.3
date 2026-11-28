@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "jacesmegamod:block/atown_trumphwood_log_top",
+    "side": "jacesmegamod:block/atown_trumphwood_log"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "atown_trumphwood",
+  "ingredients": [
+    "jacesmegamod:atown_trumphwood_planks"
+  ],
+  "result": {
+    "id": "jacesmegamod:atown_trumphwood_button"
+  }
+}

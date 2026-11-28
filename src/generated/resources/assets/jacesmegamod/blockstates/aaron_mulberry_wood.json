@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "jacesmegamod:block/aaron_mulberry_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "jacesmegamod:block/aaron_mulberry_wood"
+    },
+    "axis=z": {
+      "model": "jacesmegamod:block/aaron_mulberry_wood",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "atown_trumphwood",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "jacesmegamod:atown_trumphwood_planks"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "jacesmegamod:atown_trumphwood_fence_gate"
+  }
+}

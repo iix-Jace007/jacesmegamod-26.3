@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "jacesmegamod:block/stripped_aaron_mulberry_log_slab"
+    },
+    "type=double": {
+      "model": "jacesmegamod:block/stripped_aaron_mulberry_log"
+    },
+    "type=top": {
+      "model": "jacesmegamod:block/stripped_aaron_mulberry_log_slab_top"
+    }
+  }
+}

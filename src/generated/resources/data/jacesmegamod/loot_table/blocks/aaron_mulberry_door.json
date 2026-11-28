@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "jacesmegamod:aaron_mulberry_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "jacesmegamod:aaron_mulberry_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "jacesmegamod:blocks/aaron_mulberry_door"
+}

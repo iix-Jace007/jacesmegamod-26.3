@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "jacesmegamod:block/atown_trumphwood_door_bottom",
+    "top": "jacesmegamod:block/atown_trumphwood_door_top"
+  }
+}

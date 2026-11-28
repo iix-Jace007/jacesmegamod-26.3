@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "aaron_mulberry",
+  "ingredients": [
+    "jacesmegamod:aaron_mulberry_planks"
+  ],
+  "result": {
+    "id": "jacesmegamod:aaron_mulberry_button"
+  }
+}

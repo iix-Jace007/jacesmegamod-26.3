@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_atown_trumphwood_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "jacesmegamod:atown_trumphwood_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "jacesmegamod:atown_trumphwood_door"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_atown_trumphwood_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "jacesmegamod:atown_trumphwood_door"
+    ]
+  }
+}

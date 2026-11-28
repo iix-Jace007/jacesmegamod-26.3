@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "jacesmegamod:block/atown_trumphwood_planks"
+  }
+}

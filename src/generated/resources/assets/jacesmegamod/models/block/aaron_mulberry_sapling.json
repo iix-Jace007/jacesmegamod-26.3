@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "jacesmegamod:block/aaron_mulberry_sapling"
+  }
+}

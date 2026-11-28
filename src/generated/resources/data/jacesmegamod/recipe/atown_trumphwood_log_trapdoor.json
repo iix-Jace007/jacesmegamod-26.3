@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "atown_trumphwood",
+  "key": {
+    "#": "jacesmegamod:atown_trumphwood_log"
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 2,
+    "id": "jacesmegamod:atown_trumphwood_log_trapdoor"
+  }
+}

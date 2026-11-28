@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "aaron_mulberry",
+  "key": {
+    "#": "jacesmegamod:aaron_mulberry_planks"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "jacesmegamod:aaron_mulberry_stairs"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "jacesmegamod:block/agrabah_cedar_planks",
+    "side": "jacesmegamod:block/agrabah_cedar_planks",
+    "top": "jacesmegamod:block/agrabah_cedar_planks"
+  }
+}

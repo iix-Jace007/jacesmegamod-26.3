@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "atown_trumphwood",
+  "key": {
+    "#": "jacesmegamod:atown_trumphwood_planks"
+  },
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "result": {
+    "count": 3,
+    "id": "jacesmegamod:atown_trumphwood_door"
+  }
+}

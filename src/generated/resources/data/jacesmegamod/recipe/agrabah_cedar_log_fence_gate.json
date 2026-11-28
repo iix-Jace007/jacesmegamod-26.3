@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "agrabah_cedar",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "jacesmegamod:agrabah_cedar_log"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "jacesmegamod:agrabah_cedar_log_fence_gate"
+  }
+}

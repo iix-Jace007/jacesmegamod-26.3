@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "jacesmegamod:atown_trumphwood_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "jacesmegamod:atown_trumphwood_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "jacesmegamod:blocks/atown_trumphwood_door"
+}

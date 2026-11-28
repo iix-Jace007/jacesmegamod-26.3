@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "jacesmegamod:aaron_mulberry_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "jacesmegamod:aaron_mulberry_pressureplate"
+  }
+}

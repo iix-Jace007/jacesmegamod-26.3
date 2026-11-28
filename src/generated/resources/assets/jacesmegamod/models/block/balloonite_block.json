@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "jacesmegamod:block/balloonite_block"
-  }
-}

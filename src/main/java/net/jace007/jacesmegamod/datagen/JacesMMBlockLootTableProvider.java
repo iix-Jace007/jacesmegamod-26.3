@@ -95,9 +95,9 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
         add(JacesMMBlocks.AGRABAH_CEDAR_LEAVES.get(), block -> createLeavesDrops(block,
                 JacesMMBlocks.AGRABAH_CEDAR_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
 
-        // add(JacesMMblocks.POTTED_ATOWN_TRUMPHWOOD_SAPLING.get(), createPotFlowerItemTable(JacesMMblocks.ATOWN_TRUMPHWOOD_SAPLING));
-        // add(JacesMMblocks.POTTED_AARON_MULBERRY.get(), createPotFlowerItemTable(JacesMMblocks.AARON_MULBERRY_SAPLING));
-        // add(JacesMMblocks.POTTED_AGRABAH_CEDAR_SAPLING.get(), createPotFlowerItemTable(JacesMMblocks.AGRABAH_CEDAR_SAPLING));
+        add(JacesMMBlocks.POTTED_ATOWN_TRUMPHWOOD_SAPLING.get(), createPotFlowerItemTable(JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING));
+        add(JacesMMBlocks.POTTED_AARON_MULBERRY_SAPLING.get(), createPotFlowerItemTable(JacesMMBlocks.AARON_MULBERRY_SAPLING));
+        add(JacesMMBlocks.POTTED_AGRABAH_CEDAR_SAPLING.get(), createPotFlowerItemTable(JacesMMBlocks.AGRABAH_CEDAR_SAPLING));
 
     }
 

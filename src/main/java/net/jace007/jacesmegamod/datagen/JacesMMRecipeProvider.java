@@ -2,33 +2,25 @@ package net.jace007.jacesmegamod.datagen;
 
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
 import net.jace007.jacesmegamod.tags.JacesMMTags;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.MultiRegistryBootstrap;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.Recipe;
 
 import java.util.concurrent.CompletableFuture;
 
 public class JacesMMRecipeProvider extends RecipeProvider {
-    protected JacesMMRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
-        super(registries, output);
+    public JacesMMRecipeProvider(BootstrapContext<Recipe<?>> recipeContext, BootstrapContext<Advancement> advancementContext) {
+        super(recipeContext, advancementContext);
     }
-    public static class Runner extends RecipeProvider.Runner {
-        public Runner(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> registries) {
-            super(packOutput, registries);
-        }
-
-        @Override
-        protected RecipeProvider createRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
-            return new JacesMMRecipeProvider(registries, output);
-        }
-
-        @Override
-        public String getName() {
-            return "JacesMegaMod Recipes";
-        }
+    public static MultiRegistryBootstrap create() {
+        return RecipeProvider.asBootstrap(JacesMMRecipeProvider::new);
     }
 
     @Override

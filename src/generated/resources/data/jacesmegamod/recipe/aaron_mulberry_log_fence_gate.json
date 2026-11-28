@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "aaron_mulberry",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "jacesmegamod:aaron_mulberry_log"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "jacesmegamod:aaron_mulberry_log_fence_gate"
+  }
+}

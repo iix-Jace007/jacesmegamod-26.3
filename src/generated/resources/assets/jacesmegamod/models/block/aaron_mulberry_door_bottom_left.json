@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "jacesmegamod:block/aaron_mulberry_door_bottom",
+    "top": "jacesmegamod:block/aaron_mulberry_door_top"
+  }
+}

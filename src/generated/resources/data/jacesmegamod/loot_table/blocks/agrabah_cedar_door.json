@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "jacesmegamod:agrabah_cedar_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "jacesmegamod:agrabah_cedar_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "jacesmegamod:blocks/agrabah_cedar_door"
+}

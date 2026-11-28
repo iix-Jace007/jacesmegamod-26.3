@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "jacesmegamod:block/aaron_mulberry_pressureplate"
+    },
+    "powered=true": {
+      "model": "jacesmegamod:block/aaron_mulberry_pressureplate_down"
+    }
+  }
+}

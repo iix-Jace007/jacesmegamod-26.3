@@ -18,21 +18,21 @@ public class JacesMMCreativeModTabs {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, JacesMegaMod.MOD_ID);
 
     public static final Supplier<CreativeModeTab> JMM_ORES_TAB = CREATIVE_MODE_TABS.register("jmm_ores_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(JaceMMItems.BALLOONITE.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(JacesMMBlocks.AARON_MULBERRY_LOG.get()))
                     .title(Component.translatable("creativetab.jacesmegamod.jmm_ores"))
                     .withTabsAfter(Identifier.fromNamespaceAndPath(JacesMegaMod.MOD_ID, "jmm_wood_tab"))
                     .displayItems((itemDisplayParameters, output) -> {
-                        output.accept(JaceMMItems.BALLOONITE);
-                        output.accept(JacesMMBlocks.BALLOONITE_BLOCK);
-                        output.accept(JacesMMBlocks.BALLOONITE_ORE);
-                        output.accept(JaceMMItems.GOTHITE_INGOT);
+                        //output.accept(JaceMMItems.BALLOONITE);
+                        //output.accept(JacesMMBlocks.BALLOONITE_BLOCK);
+                        //output.accept(JacesMMBlocks.BALLOONITE_ORE);
+                        //output.accept(JaceMMItems.GOTHITE_INGOT);
 
 
                     }).build());
 
 
     public static final Supplier<CreativeModeTab> JMM_WOOD_TAB = CREATIVE_MODE_TABS.register("jmm_wood_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(JaceMMItems.BALLOONITE.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(JacesMMBlocks.AARON_MULBERRY_LOG.get()))
                     .title(Component.translatable("creativetab.jacesmegamod.jmm_woods"))
                     .displayItems((itemDisplayParameters, output) -> {
 

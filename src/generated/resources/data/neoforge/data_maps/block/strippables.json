@@ -1,0 +1,22 @@
+{
+  "values": {
+    "jacesmegamod:aaron_mulberry_log": {
+      "stripped_block": "jacesmegamod:aaron_mulberry_log"
+    },
+    "jacesmegamod:aaron_mulberry_wood": {
+      "stripped_block": "jacesmegamod:aaron_mulberry_wood"
+    },
+    "jacesmegamod:agrabah_cedar_log": {
+      "stripped_block": "jacesmegamod:agrabah_cedar_log"
+    },
+    "jacesmegamod:agrabah_cedar_wood": {
+      "stripped_block": "jacesmegamod:stripped_agrabah_cedar_wood"
+    },
+    "jacesmegamod:atown_trumphwood_log": {
+      "stripped_block": "jacesmegamod:atown_trumphwood_log"
+    },
+    "jacesmegamod:atown_trumphwood_wood": {
+      "stripped_block": "jacesmegamod:atown_trumphwood_wood"
+    }
+  }
+}

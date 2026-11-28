@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "jacesmegamod:block/atown_trumphwood_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "jacesmegamod:block/atown_trumphwood_log"
+    },
+    "axis=z": {
+      "model": "jacesmegamod:block/atown_trumphwood_log_horizontal",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "jacesmegamod:atown_trumphwood_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "jacesmegamod:atown_trumphwood_pressureplate"
+  }
+}

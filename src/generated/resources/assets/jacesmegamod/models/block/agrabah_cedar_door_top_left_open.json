@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left_open",
+  "textures": {
+    "bottom": "jacesmegamod:block/agrabah_cedar_door_bottom",
+    "top": "jacesmegamod:block/agrabah_cedar_door_top"
+  }
+}

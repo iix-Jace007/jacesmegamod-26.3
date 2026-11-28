@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "jacesmegamod:block/stripped_agrabah_cedar_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "jacesmegamod:block/stripped_agrabah_cedar_wood"
+    },
+    "axis=z": {
+      "model": "jacesmegamod:block/stripped_agrabah_cedar_wood",
+      "x": 90
+    }
+  }
+}

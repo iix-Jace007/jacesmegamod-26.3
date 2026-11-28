@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#jacesmegamod:atown_trumphwood_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "jacesmegamod:atown_trumphwood_planks"
+  }
+}

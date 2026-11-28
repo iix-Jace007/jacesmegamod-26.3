@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flower_pot"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "jacesmegamod:agrabah_cedar_sapling"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "jacesmegamod:blocks/potted_agrabah_cedar_sapling"
+}

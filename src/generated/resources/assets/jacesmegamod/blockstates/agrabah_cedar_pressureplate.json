@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "jacesmegamod:block/agrabah_cedar_pressureplate"
+    },
+    "powered=true": {
+      "model": "jacesmegamod:block/agrabah_cedar_pressureplate_down"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "jacesmegamod:block/agrabah_cedar_log"
+  }
+}

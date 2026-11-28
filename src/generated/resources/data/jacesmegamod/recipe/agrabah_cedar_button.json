@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "agrabah_cedar",
+  "ingredients": [
+    "jacesmegamod:agrabah_cedar_planks"
+  ],
+  "result": {
+    "id": "jacesmegamod:agrabah_cedar_button"
+  }
+}

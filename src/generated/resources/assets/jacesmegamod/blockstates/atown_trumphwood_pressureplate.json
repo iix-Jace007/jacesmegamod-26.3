@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "jacesmegamod:block/atown_trumphwood_pressureplate"
+    },
+    "powered=true": {
+      "model": "jacesmegamod:block/atown_trumphwood_pressureplate_down"
+    }
+  }
+}

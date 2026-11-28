@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "jacesmegamod:block/agrabah_cedar_log_slab"
+    },
+    "type=double": {
+      "model": "jacesmegamod:block/agrabah_cedar_log"
+    },
+    "type=top": {
+      "model": "jacesmegamod:block/agrabah_cedar_log_slab_top"
+    }
+  }
+}

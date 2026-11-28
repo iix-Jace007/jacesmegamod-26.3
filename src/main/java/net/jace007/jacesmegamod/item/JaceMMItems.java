@@ -11,8 +11,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class JaceMMItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(JacesMegaMod.MOD_ID);
 
-    public static final DeferredItem<Item> GOTHITE_INGOT = ITEMS.registerSimpleItem("gothite_ingot");
-    public static final DeferredItem<Item> BALLOONITE = ITEMS.registerSimpleItem("balloonite");
+    //public static final DeferredItem<Item> GOTHITE_INGOT = ITEMS.registerSimpleItem("gothite_ingot");
+    //public static final DeferredItem<Item> BALLOONITE = ITEMS.registerSimpleItem("balloonite");
 
     public static ResourceKey<Item> getRK(Item item) {
         return BuiltInRegistries.ITEM.getResourceKey(item).get();

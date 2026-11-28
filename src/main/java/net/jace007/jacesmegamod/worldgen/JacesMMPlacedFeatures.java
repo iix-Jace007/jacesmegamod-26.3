@@ -8,7 +8,7 @@ import net.minecraft.data.worldgen.placement.OrePlacements;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.levelgen.VerticalAnchor;
-import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.placement.HeightRangePlacement;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import net.minecraft.world.level.levelgen.placement.PlacementModifier;
@@ -24,11 +24,11 @@ public class JacesMMPlacedFeatures {
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
         var configuredFeatures =
-                context.lookup(Registries.CONFIGURED_FEATURE);
+                context.lookup(Registries.FEATURE);
 
-    //    register(context, OVERWORLD_BALLOONITE_ORE_PLACED_KEY, configuredFeatures.getOrThrow(JacesMMConfiguredFeatures.OVERWORLD_BALLOONITE_ORE_KEY),
-    //            OrePlacements.commonOrePlacement(12,
-    //                    HeightRangePlacement.triangle(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(80))));
+    //register(context, OVERWORLD_BALLOONITE_ORE_PLACED_KEY, configuredFeatures.getOrThrow(JacesMMFeatures.OVERWORLD_BALLOONITE_ORE_KEY),
+    //        OrePlacements.commonOrePlacement(12,
+    //                HeightRangePlacement.triangle(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(80))));
 
     }
 
@@ -37,7 +37,7 @@ public class JacesMMPlacedFeatures {
     }
 
     private static void register(BootstrapContext<PlacedFeature> context, ResourceKey<PlacedFeature> key,
-                                 Holder<ConfiguredFeature<?, ?>> configuration, List<PlacementModifier> modifiers) {
+                                 Holder<Feature> configuration, List<PlacementModifier> modifiers) {
         context.register(key, new PlacedFeature(configuration, List.copyOf(modifiers)));
     }
 }
