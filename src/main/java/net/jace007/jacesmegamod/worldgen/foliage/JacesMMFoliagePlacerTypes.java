@@ -1,4 +1,4 @@
-package net.jace007.jacesmegamod.worldgen.tree;
+package net.jace007.jacesmegamod.worldgen.foliage;
 
 import net.jace007.jacesmegamod.JacesMegaMod;
 import net.minecraft.core.registries.BuiltInRegistries;

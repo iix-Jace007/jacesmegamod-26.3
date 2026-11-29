@@ -79,6 +79,7 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.AARON_MULBERRY_LOG_TRAPDOOR);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_PRESSUREPLATE);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_BUTTON);
+                        output.accept(JacesMMBlocks.AARON_MULBERRY_LEAVES);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_SAPLING);
 
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_LOG);
@@ -101,6 +102,7 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_LOG_TRAPDOOR);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_PRESSUREPLATE);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_BUTTON);
+                        output.accept(JacesMMBlocks.AGRABAH_CEDAR_LEAVES);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_SAPLING);
 
                     }).build());

@@ -1,4 +1,4 @@
-package net.jace007.jacesmegamod.worldgen.tree;
+package net.jace007.jacesmegamod.worldgen.foliage;
 
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;

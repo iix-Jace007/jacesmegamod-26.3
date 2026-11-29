@@ -5,6 +5,7 @@ import net.jace007.jacesmegamod.block.custom.JacesFRPBlock;
 import net.jace007.jacesmegamod.block.custom.JacesMMLeaves;
 import net.jace007.jacesmegamod.block.custom.JacesMMPlanks;
 import net.jace007.jacesmegamod.item.JaceMMItems;
+import net.jace007.jacesmegamod.particle.JacesMMParticleTypes;
 import net.jace007.jacesmegamod.worldgen.tree.JacesMMTreeGrower;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -300,7 +301,7 @@ public class JacesMMBlocks {
                     properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PRESSURE_PLATE));
     public static final DeferredBlock<Block> AGRABAH_CEDAR_LEAVES =
             registerBlock("agrabah_cedar_leaves",properties -> new JacesMMLeaves(
-                            0.01f, ParticleTypes.CHERRY_LEAVES, properties),
+                            0.01f, JacesMMParticleTypes.AGRABAH_CEDAR_LEAF.get(), properties),
                     p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES));
     public static final DeferredBlock<Block> AGRABAH_CEDAR_SAPLING =
             registerBlock("agrabah_cedar_sapling",
