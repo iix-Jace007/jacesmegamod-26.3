@@ -1,6 +1,7 @@
 package net.jace007.jacesmegamod.datagen;
 
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
+import net.jace007.jacesmegamod.item.JaceMMItems;
 import net.jace007.jacesmegamod.tags.JacesMMTags;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
@@ -67,6 +68,12 @@ public class JacesMMRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS.get()), has(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS))
                 .group("atown_trumphwood").save(output);
         pressurePlate(JacesMMBlocks.ATOWN_TRUMPHWOOD_PRESSUREPLATE.get(), JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS);
+        signBuilder(JaceMMItems.ATOWN_TRUMPHWOOD_SIGN.get(), Ingredient.of(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS.get()), has(JacesMMBlocks.ATOWN_TRUMPHWOOD_PLANKS.get()))
+                .save(output);
+        hangingSignBuilder(JaceMMItems.ATOWN_TRUMPHWOOD_HANGING_SIGN.get(), Ingredient.of(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get(), JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_WOOD.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get()), has(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_LOG.get()))
+                .save(output);
 
         // AARON_MULBERRY
         woodFromLogs(JacesMMBlocks.AARON_MULBERRY_WOOD, JacesMMBlocks.AARON_MULBERRY_LOG);
@@ -109,6 +116,12 @@ public class JacesMMRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS))
                 .group("aaron_mulberry").save(output);
         pressurePlate(JacesMMBlocks.AARON_MULBERRY_PRESSUREPLATE.get(), JacesMMBlocks.AARON_MULBERRY_PLANKS);
+        signBuilder(JaceMMItems.AARON_MULBERRY_SIGN.get(), Ingredient.of(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()), has(JacesMMBlocks.AARON_MULBERRY_PLANKS.get()))
+                .save(output);
+        hangingSignBuilder(JaceMMItems.AARON_MULBERRY_HANGING_SIGN.get(), Ingredient.of(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get(), JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get()), has(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get()))
+                .save(output);
 
         // Agrabah Cedar
         woodFromLogs(JacesMMBlocks.AGRABAH_CEDAR_WOOD, JacesMMBlocks.AGRABAH_CEDAR_LOG);
@@ -151,6 +164,11 @@ public class JacesMMRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.get()), has(JacesMMBlocks.AGRABAH_CEDAR_PLANKS))
                 .group("agrabah_cedar").save(output);
         pressurePlate(JacesMMBlocks.AGRABAH_CEDAR_PRESSUREPLATE.get(), JacesMMBlocks.AGRABAH_CEDAR_PLANKS);
-
+        signBuilder(JaceMMItems.AGRABAH_CEDAR_SIGN.get(), Ingredient.of(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.get()), has(JacesMMBlocks.AGRABAH_CEDAR_PLANKS.get()))
+                .save(output);
+        hangingSignBuilder(JaceMMItems.AGRABAH_CEDAR_HANGING_SIGN.get(), Ingredient.of(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get(), JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_WOOD.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get()), has(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get()))
+                .save(output);
     }
 }

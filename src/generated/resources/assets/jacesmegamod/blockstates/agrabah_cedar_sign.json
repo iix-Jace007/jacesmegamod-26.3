@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_0"
+    },
+    "rotation=1": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_1"
+    },
+    "rotation=10": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_2",
+      "y": 180
+    },
+    "rotation=11": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_3",
+      "y": 180
+    },
+    "rotation=12": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_0",
+      "y": 270
+    },
+    "rotation=13": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_1",
+      "y": 270
+    },
+    "rotation=14": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_2",
+      "y": 270
+    },
+    "rotation=15": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_3",
+      "y": 270
+    },
+    "rotation=2": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_2"
+    },
+    "rotation=3": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_3"
+    },
+    "rotation=4": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_0",
+      "y": 90
+    },
+    "rotation=5": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_1",
+      "y": 90
+    },
+    "rotation=6": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_2",
+      "y": 90
+    },
+    "rotation=7": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_3",
+      "y": 90
+    },
+    "rotation=8": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_0",
+      "y": 180
+    },
+    "rotation=9": {
+      "model": "jacesmegamod:block/agrabah_cedar_sign_1",
+      "y": 180
+    }
+  }
+}

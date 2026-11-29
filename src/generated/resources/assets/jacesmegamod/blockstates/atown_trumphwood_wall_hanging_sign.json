@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "jacesmegamod:block/atown_trumphwood_wall_hanging_sign"
+      },
+      {
+        "model": "jacesmegamod:block/atown_trumphwood_wall_hanging_sign",
+        "y": 90
+      },
+      {
+        "model": "jacesmegamod:block/atown_trumphwood_wall_hanging_sign",
+        "y": 180
+      },
+      {
+        "model": "jacesmegamod:block/atown_trumphwood_wall_hanging_sign",
+        "y": 270
+      }
+    ]
+  }
+}

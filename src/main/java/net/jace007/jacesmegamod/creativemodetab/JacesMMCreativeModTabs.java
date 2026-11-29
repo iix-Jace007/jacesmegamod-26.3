@@ -56,6 +56,8 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_TRAPDOOR);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_PRESSUREPLATE);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_BUTTON);
+                        output.accept(JaceMMItems.ATOWN_TRUMPHWOOD_SIGN);
+                        output.accept(JaceMMItems.ATOWN_TRUMPHWOOD_HANGING_SIGN);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING);
 
@@ -79,6 +81,8 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.AARON_MULBERRY_LOG_TRAPDOOR);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_PRESSUREPLATE);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_BUTTON);
+                        output.accept(JaceMMItems.AARON_MULBERRY_SIGN);
+                        output.accept(JaceMMItems.AARON_MULBERRY_HANGING_SIGN);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_LEAVES);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_SAPLING);
 
@@ -102,6 +106,8 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_LOG_TRAPDOOR);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_PRESSUREPLATE);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_BUTTON);
+                        output.accept(JaceMMItems.AGRABAH_CEDAR_SIGN);
+                        output.accept(JaceMMItems.AGRABAH_CEDAR_HANGING_SIGN);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_LEAVES);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_SAPLING);
 

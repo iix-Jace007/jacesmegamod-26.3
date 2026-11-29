@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "hanging_sign",
+  "key": {
+    "#": [
+      "jacesmegamod:stripped_atown_trumphwood_log",
+      "jacesmegamod:stripped_atown_trumphwood_wood"
+    ],
+    "X": "minecraft:iron_chain"
+  },
+  "pattern": [
+    "X X",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "jacesmegamod:atown_trumphwood_hanging_sign"
+  }
+}

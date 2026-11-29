@@ -1,6 +1,7 @@
 package net.jace007.jacesmegamod.datagen;
 
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
+import net.jace007.jacesmegamod.item.JaceMMItems;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.loot.BlockLootSubProvider;
@@ -18,6 +19,38 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
 
     @Override
     protected void generate() {
+
+        // A-Town Trumphwood signs
+        dropOther(JacesMMBlocks.ATOWN_TRUMPHWOOD_SIGN.get(),
+                JaceMMItems.ATOWN_TRUMPHWOOD_SIGN.get());
+        dropOther(JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_SIGN.get(),
+                JaceMMItems.ATOWN_TRUMPHWOOD_SIGN.get());
+        dropOther(JacesMMBlocks.ATOWN_TRUMPHWOOD_HANGING_SIGN.get(),
+                JaceMMItems.ATOWN_TRUMPHWOOD_HANGING_SIGN.get());
+        dropOther(JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_HANGING_SIGN.get(),
+                JaceMMItems.ATOWN_TRUMPHWOOD_HANGING_SIGN.get());
+
+
+        // Aaron Mulberry signs
+        dropOther(JacesMMBlocks.AARON_MULBERRY_SIGN.get(),
+                JaceMMItems.AARON_MULBERRY_SIGN.get());
+        dropOther(JacesMMBlocks.AARON_MULBERRY_WALL_SIGN.get(),
+                JaceMMItems.AARON_MULBERRY_SIGN.get());
+        dropOther(JacesMMBlocks.AARON_MULBERRY_HANGING_SIGN.get(),
+                JaceMMItems.AARON_MULBERRY_HANGING_SIGN.get());
+        dropOther(JacesMMBlocks.AARON_MULBERRY_WALL_HANGING_SIGN.get(),
+                JaceMMItems.AARON_MULBERRY_HANGING_SIGN.get());
+
+
+        // Agrabah Cedar signs
+        dropOther(JacesMMBlocks.AGRABAH_CEDAR_SIGN.get(),
+                JaceMMItems.AGRABAH_CEDAR_SIGN.get());
+        dropOther(JacesMMBlocks.AGRABAH_CEDAR_WALL_SIGN.get(),
+                JaceMMItems.AGRABAH_CEDAR_SIGN.get());
+        dropOther(JacesMMBlocks.AGRABAH_CEDAR_HANGING_SIGN.get(),
+                JaceMMItems.AGRABAH_CEDAR_HANGING_SIGN.get());
+        dropOther(JacesMMBlocks.AGRABAH_CEDAR_WALL_HANGING_SIGN.get(),
+                JaceMMItems.AGRABAH_CEDAR_HANGING_SIGN.get());
 
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_STAIRS.get());
         dropSelf(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG_STAIRS.get());

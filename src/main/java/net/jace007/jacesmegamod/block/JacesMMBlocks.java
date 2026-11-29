@@ -5,6 +5,8 @@ import net.jace007.jacesmegamod.block.custom.JacesFRPBlock;
 import net.jace007.jacesmegamod.block.custom.JacesMMLeaves;
 import net.jace007.jacesmegamod.block.custom.JacesMMPlanks;
 import net.jace007.jacesmegamod.item.JaceMMItems;
+import net.jace007.jacesmegamod.other.JacesMMSignRegistration;
+import net.jace007.jacesmegamod.other.JacesMMWoodTypes;
 import net.jace007.jacesmegamod.particle.JacesMMParticleTypes;
 import net.jace007.jacesmegamod.worldgen.tree.JacesMMTreeGrower;
 import net.minecraft.core.particles.ParticleTypes;
@@ -127,6 +129,28 @@ public class JacesMMBlocks {
                             () -> (FlowerPotBlock) Blocks.FLOWER_POT,
                             ATOWN_TRUMPHWOOD_SAPLING, properties),
                     properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_OAK_SAPLING));
+
+    public static final DeferredBlock<StandingSignBlock> ATOWN_TRUMPHWOOD_SIGN =
+            BLOCKS.registerBlock("atown_trumphwood_sign",
+                    properties -> new StandingSignBlock(
+                            JacesMMWoodTypes.ATOWN_TRUMPHWOOD, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN));
+    public static final DeferredBlock<WallSignBlock> ATOWN_TRUMPHWOOD_WALL_SIGN =
+            BLOCKS.registerBlock("atown_trumphwood_wall_sign",
+                    properties -> new WallSignBlock(
+                            JacesMMWoodTypes.ATOWN_TRUMPHWOOD, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN));
+    public static final DeferredBlock<CeilingHangingSignBlock> ATOWN_TRUMPHWOOD_HANGING_SIGN =
+            BLOCKS.registerBlock("atown_trumphwood_hanging_sign",
+                    properties -> new CeilingHangingSignBlock(
+                            JacesMMWoodTypes.ATOWN_TRUMPHWOOD, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN));
+    public static final DeferredBlock<WallHangingSignBlock> ATOWN_TRUMPHWOOD_WALL_HANGING_SIGN =
+            BLOCKS.registerBlock("atown_trumphwood_wall_hanging_sign",
+                    properties -> new WallHangingSignBlock(
+                            JacesMMWoodTypes.ATOWN_TRUMPHWOOD, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN));
+
     // Aaron Mulberry
     public static final DeferredBlock<Block> AARON_MULBERRY_LOG  =
             registerBlock("aaron_mulberry_log",
@@ -217,6 +241,27 @@ public class JacesMMBlocks {
                             () -> (FlowerPotBlock) Blocks.FLOWER_POT,
                             AARON_MULBERRY_SAPLING, properties),
                     properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_OAK_SAPLING));
+
+    public static final DeferredBlock<StandingSignBlock> AARON_MULBERRY_SIGN =
+            BLOCKS.registerBlock("aaron_mulberry_sign",
+                    properties -> new StandingSignBlock(
+                            JacesMMWoodTypes.AARON_MULBERRY, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN));
+    public static final DeferredBlock<WallSignBlock> AARON_MULBERRY_WALL_SIGN =
+            BLOCKS.registerBlock("aaron_mulberry_wall_sign",
+                    properties -> new WallSignBlock(
+                            JacesMMWoodTypes.AARON_MULBERRY, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN));
+    public static final DeferredBlock<CeilingHangingSignBlock> AARON_MULBERRY_HANGING_SIGN =
+            BLOCKS.registerBlock("aaron_mulberry_hanging_sign",
+                    properties -> new CeilingHangingSignBlock(
+                            JacesMMWoodTypes.AARON_MULBERRY, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN));
+    public static final DeferredBlock<WallHangingSignBlock> AARON_MULBERRY_WALL_HANGING_SIGN =
+            BLOCKS.registerBlock("aaron_mulberry_wall_hanging_sign",
+                    properties -> new WallHangingSignBlock(
+                            JacesMMWoodTypes.AARON_MULBERRY, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN));
 
     // Abby Cherry
     // Abyssal Mangrove
@@ -313,6 +358,28 @@ public class JacesMMBlocks {
                             () -> (FlowerPotBlock) Blocks.FLOWER_POT,
                             AGRABAH_CEDAR_SAPLING, properties),
                     properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_OAK_SAPLING));
+
+    public static final DeferredBlock<StandingSignBlock> AGRABAH_CEDAR_SIGN =
+            BLOCKS.registerBlock("agrabah_cedar_sign",
+                    properties -> new StandingSignBlock(
+                            JacesMMWoodTypes.AGRABAH_CEDAR, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN));
+    public static final DeferredBlock<WallSignBlock> AGRABAH_CEDAR_WALL_SIGN =
+            BLOCKS.registerBlock("agrabah_cedar_wall_sign",
+                    properties -> new WallSignBlock(
+                            JacesMMWoodTypes.AGRABAH_CEDAR, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN));
+    public static final DeferredBlock<CeilingHangingSignBlock> AGRABAH_CEDAR_HANGING_SIGN =
+            BLOCKS.registerBlock("agrabah_cedar_hanging_sign",
+                    properties -> new CeilingHangingSignBlock(
+                            JacesMMWoodTypes.AGRABAH_CEDAR, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN));
+    public static final DeferredBlock<WallHangingSignBlock> AGRABAH_CEDAR_WALL_HANGING_SIGN =
+            BLOCKS.registerBlock("agrabah_cedar_wall_hanging_sign",
+                    properties -> new WallHangingSignBlock(
+                            JacesMMWoodTypes.AGRABAH_CEDAR, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN));
+
     // Ajay Loner
     // Alanth
     // Albon Willow
@@ -371,5 +438,9 @@ public class JacesMMBlocks {
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
+
+        eventBus.addListener(
+                JacesMMSignRegistration::registerSignBlocks
+        );
     }
 }

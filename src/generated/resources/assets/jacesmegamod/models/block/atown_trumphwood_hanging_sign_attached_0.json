@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_attached_hanging_sign_rot_0",
+  "textures": {
+    "all": "jacesmegamod:block/atown_trumphwood_hanging_sign",
+    "particle": "jacesmegamod:block/atown_trumphwood_hanging_sign"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "jacesmegamod:agrabah_cedar_sign"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "jacesmegamod:blocks/agrabah_cedar_sign"
+}

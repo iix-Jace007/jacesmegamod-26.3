@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "jacesmegamod:block/agrabah_cedar_wall_sign"
+      },
+      {
+        "model": "jacesmegamod:block/agrabah_cedar_wall_sign",
+        "y": 90
+      },
+      {
+        "model": "jacesmegamod:block/agrabah_cedar_wall_sign",
+        "y": 180
+      },
+      {
+        "model": "jacesmegamod:block/agrabah_cedar_wall_sign",
+        "y": 270
+      }
+    ]
+  }
+}

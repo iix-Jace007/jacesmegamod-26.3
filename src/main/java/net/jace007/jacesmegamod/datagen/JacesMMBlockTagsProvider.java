@@ -124,6 +124,28 @@ public class JacesMMBlockTagsProvider extends BlockTagsProvider {
                 .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.get()))
                 .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_WOOD.get()));
 
+        // Standing signs
+        tag(BlockTags.STANDING_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_SIGN.get()));
 
+        // Wall signs
+        tag(BlockTags.WALL_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_WALL_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_WALL_SIGN.get()));
+
+        // Ceiling hanging signs
+        tag(BlockTags.CEILING_HANGING_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_HANGING_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_HANGING_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_HANGING_SIGN.get()));
+
+        // Wall hanging signs
+        tag(BlockTags.WALL_HANGING_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_HANGING_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AARON_MULBERRY_WALL_HANGING_SIGN.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_WALL_HANGING_SIGN.get()));
     }
 }

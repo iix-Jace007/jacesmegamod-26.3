@@ -56,5 +56,15 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG.asItem()))
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_WOOD.asItem()));
 
+        tag(ItemTags.SIGNS)
+                .add(JaceMMItems.getRK(JaceMMItems.ATOWN_TRUMPHWOOD_SIGN.asItem()))
+                .add(JaceMMItems.getRK(JaceMMItems.AARON_MULBERRY_SIGN.asItem()))
+                .add(JaceMMItems.getRK(JaceMMItems.AGRABAH_CEDAR_SIGN.asItem()));
+
+        tag(ItemTags.HANGING_SIGNS)
+                .add(JaceMMItems.getRK(JaceMMItems.ATOWN_TRUMPHWOOD_HANGING_SIGN.asItem()))
+                .add(JaceMMItems.getRK(JaceMMItems.AARON_MULBERRY_HANGING_SIGN.get()))
+                .add(JaceMMItems.getRK(JaceMMItems.AGRABAH_CEDAR_HANGING_SIGN.get()));
+
     }
 }

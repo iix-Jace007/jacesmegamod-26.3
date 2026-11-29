@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_wall_sign",
+  "textures": {
+    "all": "jacesmegamod:block/agrabah_cedar_sign",
+    "particle": "jacesmegamod:block/agrabah_cedar_sign"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "hanging_sign",
+  "key": {
+    "#": [
+      "jacesmegamod:stripped_agrabah_cedar_log",
+      "jacesmegamod:stripped_agrabah_cedar_wood"
+    ],
+    "X": "minecraft:iron_chain"
+  },
+  "pattern": [
+    "X X",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "jacesmegamod:agrabah_cedar_hanging_sign"
+  }
+}

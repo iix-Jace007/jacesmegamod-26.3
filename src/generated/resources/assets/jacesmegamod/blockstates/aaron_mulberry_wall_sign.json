@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "jacesmegamod:block/aaron_mulberry_wall_sign"
+      },
+      {
+        "model": "jacesmegamod:block/aaron_mulberry_wall_sign",
+        "y": 90
+      },
+      {
+        "model": "jacesmegamod:block/aaron_mulberry_wall_sign",
+        "y": 180
+      },
+      {
+        "model": "jacesmegamod:block/aaron_mulberry_wall_sign",
+        "y": 270
+      }
+    ]
+  }
+}
