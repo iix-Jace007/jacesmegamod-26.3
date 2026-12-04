@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "jacesmegamod:block/aaron_mulberry_hanging_sign"
+    "model": "jacesmegamod:item/aaron_mulberry_hanging_sign"
   }
 }

@@ -12,22 +12,21 @@ public class JacesMMParticleRegistration {
         event.registerSpriteSet(
                 JacesMMParticleTypes.ATOWN_TRUMPHWOOD_LEAF.get(),
                 sprites -> new JacesMMFallingLeavesParticle.Provider(
-                        sprites, 3.0F
-                )
-        );
+                        sprites, 3.0F));
 
         event.registerSpriteSet(
                 JacesMMParticleTypes.AARON_MULBERRY_LEAF.get(),
                 sprites -> new JacesMMFallingLeavesParticle.Provider(
-                        sprites, 3.0F
-                )
-        );
+                        sprites, 3.0F));
+
+        event.registerSpriteSet(
+                JacesMMParticleTypes.ABBY_CHERRY_LEAF.get(),
+                sprites -> new JacesMMFallingLeavesParticle.Provider(
+                        sprites, 3.0F));
 
         event.registerSpriteSet(
                 JacesMMParticleTypes.AGRABAH_CEDAR_LEAF.get(),
                 sprites -> new JacesMMFallingLeavesParticle.Provider(
-                        sprites, 3.0F
-                )
-        );
+                        sprites, 3.0F));
     }
 }

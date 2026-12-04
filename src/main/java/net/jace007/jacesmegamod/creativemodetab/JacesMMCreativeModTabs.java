@@ -86,6 +86,31 @@ public class JacesMMCreativeModTabs {
                         output.accept(JacesMMBlocks.AARON_MULBERRY_LEAVES);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_SAPLING);
 
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_LOG);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_WOOD);
+                        output.accept(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG);
+                        output.accept(JacesMMBlocks.STRIPPED_ABBY_CHERRY_WOOD);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_PLANKS);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_STAIRS);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_LOG_STAIRS);
+                        output.accept(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG_STAIRS);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_SLAB);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_LOG_SLAB);
+                        output.accept(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG_SLAB);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_FENCE);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_LOG_FENCE);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_FENCE_GATE);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_LOG_FENCE_GATE);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_DOOR);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_TRAPDOOR);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_LOG_TRAPDOOR);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_PRESSUREPLATE);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_BUTTON);
+                        output.accept(JaceMMItems.ABBY_CHERRY_SIGN);
+                        output.accept(JaceMMItems.ABBY_CHERRY_HANGING_SIGN);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_LEAVES);
+                        output.accept(JacesMMBlocks.ABBY_CHERRY_SAPLING);
+
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_LOG);
                         output.accept(JacesMMBlocks.AGRABAH_CEDAR_WOOD);
                         output.accept(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG);

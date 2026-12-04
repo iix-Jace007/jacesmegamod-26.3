@@ -8,6 +8,7 @@ import net.minecraft.client.data.models.model.TextureSlot;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 
 public class JacesMMSignModelGenerator {
 
@@ -19,8 +20,7 @@ public class JacesMMSignModelGenerator {
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_SIGN.get(),
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_SIGN.get(),
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_HANGING_SIGN.get(),
-                JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_HANGING_SIGN.get()
-        );
+                JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_HANGING_SIGN.get());
 
         // Aaron Mulberry
         registerSignModels(
@@ -28,8 +28,15 @@ public class JacesMMSignModelGenerator {
                 JacesMMBlocks.AARON_MULBERRY_SIGN.get(),
                 JacesMMBlocks.AARON_MULBERRY_WALL_SIGN.get(),
                 JacesMMBlocks.AARON_MULBERRY_HANGING_SIGN.get(),
-                JacesMMBlocks.AARON_MULBERRY_WALL_HANGING_SIGN.get()
-        );
+                JacesMMBlocks.AARON_MULBERRY_WALL_HANGING_SIGN.get());
+
+        // Abby Cherry
+        registerSignModels(
+                blockModels,
+                JacesMMBlocks.ABBY_CHERRY_SIGN.get(),
+                JacesMMBlocks.ABBY_CHERRY_WALL_SIGN.get(),
+                JacesMMBlocks.ABBY_CHERRY_HANGING_SIGN.get(),
+                JacesMMBlocks.ABBY_CHERRY_WALL_HANGING_SIGN.get());
 
         // Agrabah Cedar
         registerSignModels(
@@ -37,8 +44,7 @@ public class JacesMMSignModelGenerator {
                 JacesMMBlocks.AGRABAH_CEDAR_SIGN.get(),
                 JacesMMBlocks.AGRABAH_CEDAR_WALL_SIGN.get(),
                 JacesMMBlocks.AGRABAH_CEDAR_HANGING_SIGN.get(),
-                JacesMMBlocks.AGRABAH_CEDAR_WALL_HANGING_SIGN.get()
-        );
+                JacesMMBlocks.AGRABAH_CEDAR_WALL_HANGING_SIGN.get());
     }
 
     private static TextureMapping signTexture(Material material) {

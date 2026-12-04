@@ -27,11 +27,14 @@ public class JacesMMFeatures {
             OVERWORLD_BALLOONITE_ORE_KEY = registerKey("overworld_ballonite_ore");
 
     public static final ResourceKey<Feature>
-            AGRABAH_CEDAR_KEY = registerKey("agrabah_cedar");
-    public static final ResourceKey<Feature>
             ATOWN_TRUMPHWOOD_KEY = registerKey("atown_trumphwood");
     public static final ResourceKey<Feature>
             AARON_MULBERRY_KEY = registerKey("aaron_mulberry");
+    public static final ResourceKey<Feature>
+            ABBY_CHERRY_KEY = registerKey("abby_cherry");
+    public static final ResourceKey<Feature>
+            AGRABAH_CEDAR_KEY = registerKey("agrabah_cedar");
+
 
 
 
@@ -57,6 +60,14 @@ public class JacesMMFeatures {
                 BlockStateProvider.of(JacesMMBlocks.AARON_MULBERRY_LOG.get()),
                 new StraightTrunkPlacer(8, 4, 3),
                 BlockStateProvider.of(JacesMMBlocks.AARON_MULBERRY_LEAVES.get()),
+                new BlobFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2), 4),
+                new TwoLayersFeatureSize(1, 0, 2),
+                BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
+
+        context.register(ABBY_CHERRY_KEY, new TreeFeature.Builder(
+                BlockStateProvider.of(JacesMMBlocks.ABBY_CHERRY_LOG.get()),
+                new StraightTrunkPlacer(8, 4, 3),
+                BlockStateProvider.of(JacesMMBlocks.ABBY_CHERRY_LEAVES.get()),
                 new BlobFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2), 4),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());

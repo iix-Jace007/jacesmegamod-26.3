@@ -13,6 +13,7 @@ public class JacesMMTags {
     public static class Items {
         public static final TagKey<Item> ATOWN_TRUMPHWOOD_LOGS = createTag("atown_trumphwood_logs");
         public static final TagKey<Item> AARON_MULBERRY_LOGS = createTag("aaron_mulberry_logs");
+        public static final TagKey<Item> ABBY_CHERRY_LOGS = createTag("aaron_mulberry_logs");
         public static final TagKey<Item> AGRABAH_CEDAR_LOGS = createTag("agrabah_cedar_logs");
 
         private static TagKey<Item> createTag(String name) {

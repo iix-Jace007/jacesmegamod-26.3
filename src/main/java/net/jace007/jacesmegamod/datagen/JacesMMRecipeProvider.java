@@ -123,6 +123,54 @@ public class JacesMMRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get()), has(JacesMMBlocks.STRIPPED_AARON_MULBERRY_LOG.get()))
                 .save(output);
 
+        // Abby Cherry
+        woodFromLogs(JacesMMBlocks.ABBY_CHERRY_WOOD, JacesMMBlocks.ABBY_CHERRY_LOG);
+        woodFromLogs(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG, JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG);
+        planksFromLog(JacesMMBlocks.ABBY_CHERRY_PLANKS, JacesMMTags.Items.ABBY_CHERRY_LOGS, 4);
+        stairBuilder(JacesMMBlocks.ABBY_CHERRY_STAIRS.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()), has(JacesMMBlocks.ABBY_CHERRY_PLANKS))
+                .group("abby_cherry").save(output);
+        stairBuilder(JacesMMBlocks.ABBY_CHERRY_LOG_STAIRS.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_LOG.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_LOG.get()), has(JacesMMBlocks.ABBY_CHERRY_LOG))
+                .group("abby_cherry").save(output);
+        stairBuilder(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG_STAIRS.get(), Ingredient.of(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG.get()), has(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG))
+                .group("abby_cherry").save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.ABBY_CHERRY_SLAB.get(), JacesMMBlocks.ABBY_CHERRY_PLANKS.get());
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.ABBY_CHERRY_LOG_SLAB.get(), JacesMMBlocks.ABBY_CHERRY_LOG.get());
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG_SLAB.get(), JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG);
+        fenceBuilder(JacesMMBlocks.ABBY_CHERRY_FENCE.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()), has(JacesMMBlocks.ABBY_CHERRY_PLANKS))
+                .group("abby_cherry").save(output);
+        fenceBuilder(JacesMMBlocks.ABBY_CHERRY_LOG_FENCE.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_LOG.get()), has(JacesMMBlocks.ABBY_CHERRY_LOG))
+                .group("abby_cherry").save(output);
+        fenceGateBuilder(JacesMMBlocks.ABBY_CHERRY_FENCE_GATE.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_PLANKS))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()), has(JacesMMBlocks.ABBY_CHERRY_PLANKS))
+                .group("abby_cherry").save(output);
+        fenceGateBuilder(JacesMMBlocks.ABBY_CHERRY_LOG_FENCE_GATE.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_LOG.get()), has(JacesMMBlocks.ABBY_CHERRY_LOG))
+                .group("abby_cherry").save(output);
+        doorBuilder(JacesMMBlocks.ABBY_CHERRY_DOOR.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()), has(JacesMMBlocks.ABBY_CHERRY_PLANKS))
+                .group("abby_cherry").save(output);
+        trapdoorBuilder(JacesMMBlocks.ABBY_CHERRY_TRAPDOOR.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()), has(JacesMMBlocks.ABBY_CHERRY_PLANKS))
+                .group("abby_cherry").save(output);
+        trapdoorBuilder(JacesMMBlocks.ABBY_CHERRY_LOG_TRAPDOOR.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_LOG.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_LOG.get()), has(JacesMMBlocks.ABBY_CHERRY_LOG))
+                .group("abby_cherry").save(output);
+        buttonBuilder(JacesMMBlocks.ABBY_CHERRY_BUTTON.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()), has(JacesMMBlocks.ABBY_CHERRY_PLANKS))
+                .group("abby_cherry").save(output);
+        pressurePlate(JacesMMBlocks.ABBY_CHERRY_PRESSUREPLATE.get(), JacesMMBlocks.ABBY_CHERRY_PLANKS);
+        signBuilder(JaceMMItems.ABBY_CHERRY_SIGN.get(), Ingredient.of(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()), has(JacesMMBlocks.ABBY_CHERRY_PLANKS.get()))
+                .save(output);
+        hangingSignBuilder(JaceMMItems.ABBY_CHERRY_HANGING_SIGN.get(), Ingredient.of(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG.get(), JacesMMBlocks.STRIPPED_ABBY_CHERRY_WOOD.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG.get()), has(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG.get()))
+                .save(output);
+
         // Agrabah Cedar
         woodFromLogs(JacesMMBlocks.AGRABAH_CEDAR_WOOD, JacesMMBlocks.AGRABAH_CEDAR_LOG);
         woodFromLogs(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG, JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG);

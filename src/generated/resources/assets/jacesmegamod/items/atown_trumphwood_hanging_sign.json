@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "jacesmegamod:block/atown_trumphwood_hanging_sign"
+    "model": "jacesmegamod:item/atown_trumphwood_hanging_sign"
   }
 }

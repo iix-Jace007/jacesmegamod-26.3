@@ -23,6 +23,13 @@ public class JacesMMTreeGrower {
                     WeightedList.of(),
                     WeightedList.of(),
                     null);
+    public static final TreeGrower ABBY_CHERRY =
+            new TreeGrower(
+                    JacesMegaMod.MOD_ID + ":abby_cherry",
+                    WeightedList.of(JacesMMFeatures.ABBY_CHERRY_KEY),
+                    WeightedList.of(),
+                    WeightedList.of(),
+                    null);
     public static final TreeGrower AGRABAH_CEDAR =
             new TreeGrower(
                     JacesMegaMod.MOD_ID + ":agrabah_cedar",

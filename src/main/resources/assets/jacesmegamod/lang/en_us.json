@@ -27,6 +27,8 @@
   "block.jacesmegamod.atown_trumphwood_pressureplate": "A-Town Trumphwood Pressureplate",
   "block.jacesmegamod.atown_trumphwood_leaves": "A-Town Trumphwood Leaves",
   "block.jacesmegamod.atown_trumphwood_sapling": "A-Town Trumphwood Sapling",
+  "item.jacesmegamod.atown_trumphwood_sign": "A-Town Trumphwood Sign",
+  "item.jacesmegamod.atown_trumphwood_hanging_sign": "A-Town Trumphwood Hanging Sign",
 
   "block.jacesmegamod.aaron_mulberry_log": "Aaron Mulberry Log",
   "block.jacesmegamod.stripped_aaron_mulberry_log": "Stripped Aaron Mulberry Log",
@@ -50,6 +52,8 @@
   "block.jacesmegamod.aaron_mulberry_pressureplate": "Aaron Mulberry Pressureplate",
   "block.jacesmegamod.aaron_mulberry_leaves": "Aaron Mulberry Leaves",
   "block.jacesmegamod.aaron_mulberry_sapling": "Aaron Mulberry Sapling",
+  "item.jacesmegamod.aaron_mulberry_sign": "Aaron Mulberry Sign",
+  "item.jacesmegamod.aaron_mulberry_hanging_sign": "Aaron Mulberry Hanging Sign",
 
   "block.jacesmegamod.agrabah_cedar_log": "Agrabah Cedar Log",
   "block.jacesmegamod.stripped_agrabah_cedar_log": "Stripped Agrabah Cedar Log",
@@ -73,6 +77,8 @@
   "block.jacesmegamod.agrabah_cedar_pressureplate": "Agrabah Cedar Pressureplate",
   "block.jacesmegamod.agrabah_cedar_leaves": "Agrabah Cedar Leaves",
   "block.jacesmegamod.agrabah_cedar_sapling": "Agrabah Cedar Sapling",
+  "item.jacesmegamod.agrabah_cedar_sign": "Agrabah Cedar Sign",
+  "item.jacesmegamod.agrabah_cedar_hanging_sign": "Agrabah Cedar Hanging Sign",
 
   "creativetab.jacesmegamod.jmm_ores": "JMM Ores",
   "creativetab.jacesmegamod.jmm_woods": "JMM Woods"

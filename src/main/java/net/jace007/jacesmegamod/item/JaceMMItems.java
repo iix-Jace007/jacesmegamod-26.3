@@ -46,6 +46,20 @@ public class JaceMMItems {
                             JacesMMBlocks.AARON_MULBERRY_WALL_HANGING_SIGN.get(),
                             properties));
 
+    public static final DeferredItem<StandingAndWallBlockItem> ABBY_CHERRY_SIGN =
+            ITEMS.registerItem("abby_cherry_sign",
+                    properties -> new StandingAndWallBlockItem(
+                            JacesMMBlocks.ABBY_CHERRY_SIGN.get(),
+                            JacesMMBlocks.ABBY_CHERRY_WALL_SIGN.get(),
+                            Direction.DOWN,
+                            properties));
+    public static final DeferredItem<HangingSignItem> ABBY_CHERRY_HANGING_SIGN =
+            ITEMS.registerItem("abby_cherry_hanging_sign",
+                    properties -> new HangingSignItem(
+                            JacesMMBlocks.ABBY_CHERRY_HANGING_SIGN.get(),
+                            JacesMMBlocks.ABBY_CHERRY_WALL_HANGING_SIGN.get(),
+                            properties));
+
     public static final DeferredItem<StandingAndWallBlockItem> AGRABAH_CEDAR_SIGN =
             ITEMS.registerItem("agrabah_cedar_sign",
                     properties -> new StandingAndWallBlockItem(
