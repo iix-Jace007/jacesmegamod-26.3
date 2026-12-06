@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "jacesmegamod:block/abby_cherry_sapling"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "abby_cherry",
+  "key": {
+    "#": "jacesmegamod:abby_cherry_planks"
+  },
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "result": {
+    "count": 3,
+    "id": "jacesmegamod:abby_cherry_door"
+  }
+}

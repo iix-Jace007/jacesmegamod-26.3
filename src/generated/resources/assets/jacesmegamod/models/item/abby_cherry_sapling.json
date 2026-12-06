@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "jacesmegamod:block/abby_cherry_sapling"
+  }
+}

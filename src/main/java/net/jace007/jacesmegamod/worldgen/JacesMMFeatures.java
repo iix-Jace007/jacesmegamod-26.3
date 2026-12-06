@@ -58,25 +58,25 @@ public class JacesMMFeatures {
 
         context.register(AARON_MULBERRY_KEY, new TreeFeature.Builder(
                 BlockStateProvider.of(JacesMMBlocks.AARON_MULBERRY_LOG.get()),
-                new StraightTrunkPlacer(8, 4, 3),
+                new StraightTrunkPlacer(6, 0, 0),
                 BlockStateProvider.of(JacesMMBlocks.AARON_MULBERRY_LEAVES.get()),
-                new BlobFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2), 4),
+                new JacesMMNarrowFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
 
         context.register(ABBY_CHERRY_KEY, new TreeFeature.Builder(
                 BlockStateProvider.of(JacesMMBlocks.ABBY_CHERRY_LOG.get()),
-                new StraightTrunkPlacer(8, 4, 3),
+                new StraightTrunkPlacer(6, 0, 0),
                 BlockStateProvider.of(JacesMMBlocks.ABBY_CHERRY_LEAVES.get()),
-                new BlobFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2), 4),
+                new JacesMMNarrowFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
 
         context.register(AGRABAH_CEDAR_KEY, new TreeFeature.Builder(
                 BlockStateProvider.of(JacesMMBlocks.AGRABAH_CEDAR_LOG.get()),
-                        new StraightTrunkPlacer(8, 4, 3),
+                new StraightTrunkPlacer(6, 0, 0),
                 BlockStateProvider.of(JacesMMBlocks.AGRABAH_CEDAR_LEAVES.get()),
-                        new BlobFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2), 4),
+                new JacesMMNarrowFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
 

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "jacesmegamod:block/abby_cherry_planks"
+  }
+}

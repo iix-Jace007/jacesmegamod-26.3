@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "jacesmegamod:block/abby_cherry_pressureplate"
+    },
+    "powered=true": {
+      "model": "jacesmegamod:block/abby_cherry_pressureplate_down"
+    }
+  }
+}

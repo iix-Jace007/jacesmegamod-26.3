@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "jacesmegamod:block/abby_cherry_log",
+    "side": "jacesmegamod:block/abby_cherry_log"
+  }
+}

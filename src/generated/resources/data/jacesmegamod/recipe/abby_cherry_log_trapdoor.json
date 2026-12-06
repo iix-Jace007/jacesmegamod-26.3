@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "abby_cherry",
+  "key": {
+    "#": "jacesmegamod:abby_cherry_log"
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 2,
+    "id": "jacesmegamod:abby_cherry_log_trapdoor"
+  }
+}

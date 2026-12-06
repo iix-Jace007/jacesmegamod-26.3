@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "jacesmegamod:block/abby_cherry_wall_hanging_sign"
+      },
+      {
+        "model": "jacesmegamod:block/abby_cherry_wall_hanging_sign",
+        "y": 90
+      },
+      {
+        "model": "jacesmegamod:block/abby_cherry_wall_hanging_sign",
+        "y": 180
+      },
+      {
+        "model": "jacesmegamod:block/abby_cherry_wall_hanging_sign",
+        "y": 270
+      }
+    ]
+  }
+}

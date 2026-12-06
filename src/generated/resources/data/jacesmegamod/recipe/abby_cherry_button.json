@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "abby_cherry",
+  "ingredients": [
+    "jacesmegamod:abby_cherry_planks"
+  ],
+  "result": {
+    "id": "jacesmegamod:abby_cherry_button"
+  }
+}

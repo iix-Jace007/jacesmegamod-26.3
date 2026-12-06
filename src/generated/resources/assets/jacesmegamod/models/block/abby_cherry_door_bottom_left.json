@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "jacesmegamod:block/abby_cherry_door_bottom",
+    "top": "jacesmegamod:block/abby_cherry_door_top"
+  }
+}

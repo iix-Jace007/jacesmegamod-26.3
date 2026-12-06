@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "abby_cherry",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "jacesmegamod:abby_cherry_log"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "jacesmegamod:abby_cherry_log_fence_gate"
+  }
+}

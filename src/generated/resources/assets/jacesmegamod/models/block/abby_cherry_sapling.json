@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "jacesmegamod:block/abby_cherry_sapling"
+  }
+}

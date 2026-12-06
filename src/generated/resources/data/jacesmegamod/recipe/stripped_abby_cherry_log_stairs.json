@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "abby_cherry",
+  "key": {
+    "#": "jacesmegamod:stripped_abby_cherry_log"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "jacesmegamod:stripped_abby_cherry_log_stairs"
+  }
+}
