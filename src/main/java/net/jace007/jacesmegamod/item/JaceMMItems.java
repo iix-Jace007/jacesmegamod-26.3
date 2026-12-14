@@ -2,9 +2,11 @@ package net.jace007.jacesmegamod.item;
 
 import net.jace007.jacesmegamod.JacesMegaMod;
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
+import net.jace007.jacesmegamod.entities.JacesMMEntities;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.BoatItem;
 import net.minecraft.world.item.HangingSignItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.StandingAndWallBlockItem;
@@ -31,6 +33,15 @@ public class JaceMMItems {
                             JacesMMBlocks.ATOWN_TRUMPHWOOD_HANGING_SIGN.get(),
                             JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_HANGING_SIGN.get(),
                             properties));
+    public static final DeferredItem<BoatItem> ATOWN_TRUMPHWOOD_BOAT =
+            ITEMS.registerItem("atown_trumphwood_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.ATOWN_TRUMPHWOOD_BOAT.get(), properties));
+
+    public static final DeferredItem<BoatItem> ATOWN_TRUMPHWOOD_CHEST_BOAT =
+            ITEMS.registerItem("atown_trumphwood_chest_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.ATOWN_TRUMPHWOOD_CHEST_BOAT.get(), properties));
 
     public static final DeferredItem<StandingAndWallBlockItem> AARON_MULBERRY_SIGN =
             ITEMS.registerItem("aaron_mulberry_sign",
@@ -45,6 +56,15 @@ public class JaceMMItems {
                             JacesMMBlocks.AARON_MULBERRY_HANGING_SIGN.get(),
                             JacesMMBlocks.AARON_MULBERRY_WALL_HANGING_SIGN.get(),
                             properties));
+    public static final DeferredItem<BoatItem> AARON_MULBERRY_BOAT =
+            ITEMS.registerItem("aaron_mulberry_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.AARON_MULBERRY_BOAT.get(), properties));
+
+    public static final DeferredItem<BoatItem> AARON_MULBERRY_CHEST_BOAT =
+            ITEMS.registerItem("aaron_mulberry_chest_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.AARON_MULBERRY_CHEST_BOAT.get(), properties));
 
     public static final DeferredItem<StandingAndWallBlockItem> ABBY_CHERRY_SIGN =
             ITEMS.registerItem("abby_cherry_sign",
@@ -73,6 +93,15 @@ public class JaceMMItems {
                             JacesMMBlocks.AGRABAH_CEDAR_HANGING_SIGN.get(),
                             JacesMMBlocks.AGRABAH_CEDAR_WALL_HANGING_SIGN.get(),
                             properties));
+    public static final DeferredItem<BoatItem> AGRABAH_CEDAR_BOAT =
+            ITEMS.registerItem("agrabah_cedar_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.AGRABAH_CEDAR_BOAT.get(), properties));
+
+    public static final DeferredItem<BoatItem> AGRABAH_CEDAR_CHEST_BOAT =
+            ITEMS.registerItem("agrabah_cedar_chest_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.AGRABAH_CEDAR_CHEST_BOAT.get(), properties));
 
     // Ajay Alder
     //Alanth

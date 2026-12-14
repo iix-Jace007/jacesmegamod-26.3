@@ -6,6 +6,8 @@ import net.jace007.jacesmegamod.item.JaceMMItems;
 import net.jace007.jacesmegamod.particle.JacesMMParticleRegistration;
 import net.jace007.jacesmegamod.particle.JacesMMParticleTypes;
 import net.jace007.jacesmegamod.worldgen.foliage.JacesMMFoliagePlacerTypes;
+import net.jace007.jacesmegamod.entities.JacesMMEntities;
+
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -34,13 +36,13 @@ public class JacesMegaMod {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
+        JacesMMEntities.register(modEventBus);
         JacesMMCreativeModTabs.register(modEventBus);
         JaceMMItems.register(modEventBus);
         JacesMMBlocks.register(modEventBus);
         JacesMMFoliagePlacerTypes.FOLIAGE_PLACER_TYPES.register(modEventBus);
         JacesMMParticleTypes.PARTICLE_TYPES.register(modEventBus);
         modEventBus.addListener(JacesMMParticleRegistration::registerParticles);
-
 
 
         NeoForge.EVENT_BUS.register(this);

@@ -29,6 +29,8 @@
   "block.jacesmegamod.atown_trumphwood_sapling": "A-Town Trumphwood Sapling",
   "item.jacesmegamod.atown_trumphwood_sign": "A-Town Trumphwood Sign",
   "item.jacesmegamod.atown_trumphwood_hanging_sign": "A-Town Trumphwood Hanging Sign",
+  "item.jacesmegamod.atown_trumphwood_boat": "A-Town Trumphwood Boat",
+  "item.jacesmegamod.atown_trumphwood_chest_boat": "A-Town Trumphwood Chest Boat",
 
   "block.jacesmegamod.aaron_mulberry_log": "Aaron Mulberry Log",
   "block.jacesmegamod.stripped_aaron_mulberry_log": "Stripped Aaron Mulberry Log",
@@ -54,6 +56,8 @@
   "block.jacesmegamod.aaron_mulberry_sapling": "Aaron Mulberry Sapling",
   "item.jacesmegamod.aaron_mulberry_sign": "Aaron Mulberry Sign",
   "item.jacesmegamod.aaron_mulberry_hanging_sign": "Aaron Mulberry Hanging Sign",
+  "item.jacesmegamod.aaron_mulberry_boat": "Aaron Mulberry Boat",
+  "item.jacesmegamod.aaron_mulberry_chest_boat": "Aaron Mulberry Chest Boat",
 
   "block.jacesmegamod.abby_cherry_log": "Abby Cherry Log",
   "block.jacesmegamod.stripped_abby_cherry_log": "Stripped Abby Cherry Log",
@@ -104,6 +108,8 @@
   "block.jacesmegamod.agrabah_cedar_sapling": "Agrabah Cedar Sapling",
   "item.jacesmegamod.agrabah_cedar_sign": "Agrabah Cedar Sign",
   "item.jacesmegamod.agrabah_cedar_hanging_sign": "Agrabah Cedar Hanging Sign",
+  "item.jacesmegamod.agrabah_cedar_boat": "Agrabah Cedar Boat",
+  "item.jacesmegamod.agrabah_cedar_chest_boat": "Agrabah Cedar Chest Boat",
 
   "creativetab.jacesmegamod.jmm_ores": "JMM Ores",
   "creativetab.jacesmegamod.jmm_woods": "JMM Woods"

@@ -61,6 +61,8 @@ public class JacesMMCreativeModTabs {
                         output.accept(JaceMMItems.ATOWN_TRUMPHWOOD_HANGING_SIGN);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_LEAVES);
                         output.accept(JacesMMBlocks.ATOWN_TRUMPHWOOD_SAPLING);
+                        output.accept(JaceMMItems.ATOWN_TRUMPHWOOD_BOAT);
+                        output.accept(JaceMMItems.ATOWN_TRUMPHWOOD_CHEST_BOAT);
 
                         // Aaron Mulberry
                         output.accept(JacesMMBlocks.AARON_MULBERRY_LOG);
@@ -87,6 +89,8 @@ public class JacesMMCreativeModTabs {
                         output.accept(JaceMMItems.AARON_MULBERRY_HANGING_SIGN);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_LEAVES);
                         output.accept(JacesMMBlocks.AARON_MULBERRY_SAPLING);
+                        output.accept(JaceMMItems.AARON_MULBERRY_BOAT);
+                        output.accept(JaceMMItems.AARON_MULBERRY_CHEST_BOAT);
 
                         // Abby Cherry
                         output.accept(JacesMMBlocks.ABBY_CHERRY_LOG);
