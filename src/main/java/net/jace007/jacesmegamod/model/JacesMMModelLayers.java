@@ -1,4 +1,4 @@
-package net.jace007.jacesmegamod.models;
+package net.jace007.jacesmegamod.model;
 
 import net.jace007.jacesmegamod.JacesMegaMod;
 import net.minecraft.client.model.geom.ModelLayerLocation;

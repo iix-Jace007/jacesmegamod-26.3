@@ -2,19 +2,16 @@ package net.jace007.jacesmegamod.datagen;
 
 import net.jace007.jacesmegamod.JacesMegaMod;
 import net.jace007.jacesmegamod.block.JacesMMBlocks;
-import net.jace007.jacesmegamod.datagen.custom.JacesMMSignModelGenerator;
+import net.jace007.jacesmegamod.model.signs.JacesMMSignModelGenerator;
 import net.jace007.jacesmegamod.item.JaceMMItems;
 
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
 import net.minecraft.client.data.models.model.*;
-import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Item;
-
-import java.util.Optional;
 
 public class JacesMMModelProvider extends ModelProvider {
     public JacesMMModelProvider(PackOutput output) {

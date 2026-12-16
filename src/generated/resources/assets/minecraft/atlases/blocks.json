@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/aaron_mulberry_sign",
+      "sprite": "jacesmegamod:block/aaron_mulberry_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/atown_trumphwood_sign",
+      "sprite": "jacesmegamod:block/atown_trumphwood_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/abby_cherry_sign",
+      "sprite": "jacesmegamod:block/abby_cherry_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/agrabah_cedar_sign",
+      "sprite": "jacesmegamod:block/agrabah_cedar_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/hanging/aaron_mulberry_hanging_sign",
+      "sprite": "jacesmegamod:block/aaron_mulberry_hanging_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/hanging/atown_trumphwood_hanging_sign",
+      "sprite": "jacesmegamod:block/atown_trumphwood_hanging_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/hanging/abby_cherry_hanging_sign",
+      "sprite": "jacesmegamod:block/abby_cherry_hanging_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/hanging/agrabah_cedar_hanging_sign",
+      "sprite": "jacesmegamod:block/agrabah_cedar_hanging_sign"
+    }
+  ]
+}

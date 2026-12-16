@@ -1,9 +1,9 @@
 
-package net.jace007.jacesmegamod.models.boats;
+package net.jace007.jacesmegamod.model.boats;
 
 import net.jace007.jacesmegamod.JacesMegaMod;
 import net.jace007.jacesmegamod.entities.JacesMMEntities;
-import net.jace007.jacesmegamod.models.JacesMMModelLayers;
+import net.jace007.jacesmegamod.model.JacesMMModelLayers;
 import net.minecraft.client.model.object.boat.BoatModel;
 import net.minecraft.client.renderer.entity.BoatRenderer;
 import net.neoforged.api.distmarker.Dist;

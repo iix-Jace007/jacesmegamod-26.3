@@ -1,6 +1,7 @@
 package net.jace007.jacesmegamod;
 
 import net.jace007.jacesmegamod.datagen.*;
+import net.jace007.jacesmegamod.particle.sprite.JacesMMSpriteSourceProvider;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -28,6 +29,8 @@ public class JacesMegaModDataGen {
         //generator.addProvider(true, new JacesMMRecipeProvider.Runner(packOutput, lookupProvider));
         generator.addProvider(true, new JacesMMDataMapProvider(packOutput, lookupProvider));
         generator.addProvider(true, new JacesMMItemTagsProvider(packOutput, lookupProvider));
+        generator.addProvider(true,
+                new JacesMMSpriteSourceProvider(packOutput, lookupProvider));
 
         //generator.addProvider(true, new JacesMMDatapackProvider(packOutput, lookupProvider));
     }
