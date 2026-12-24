@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "jacesmegamod:block/abyssal_mangrove_pressureplate"
+    },
+    "powered=true": {
+      "model": "jacesmegamod:block/abyssal_mangrove_pressureplate_down"
+    }
+  }
+}

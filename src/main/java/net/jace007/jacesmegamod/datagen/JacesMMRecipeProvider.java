@@ -171,6 +171,54 @@ public class JacesMMRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG.get()), has(JacesMMBlocks.STRIPPED_ABBY_CHERRY_LOG.get()))
                 .save(output);
 
+        // Abyssal Mangrove
+        woodFromLogs(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD, JacesMMBlocks.ABYSSAL_MANGROVE_LOG);
+        woodFromLogs(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG, JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG);
+        planksFromLog(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS, JacesMMTags.Items.ABYSSAL_MANGROVE_LOGS, 4);
+        stairBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_STAIRS.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS))
+                .group("abyssal_mangrove").save(output);
+        stairBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_STAIRS.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_LOG))
+                .group("abyssal_mangrove").save(output);
+        stairBuilder(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_STAIRS.get(), Ingredient.of(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get()), has(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG))
+                .group("abyssal_mangrove").save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.ABYSSAL_MANGROVE_SLAB.get(), JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get());
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.ABYSSAL_MANGROVE_LOG_SLAB.get(), JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get());
+        slab(RecipeCategory.BUILDING_BLOCKS, JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_SLAB.get(), JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG);
+        fenceBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS))
+                .group("abyssal_mangrove").save(output);
+        fenceBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_LOG))
+                .group("abyssal_mangrove").save(output);
+        fenceGateBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE_GATE.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS))
+                .group("abyssal_mangrove").save(output);
+        fenceGateBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE_GATE.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_LOG))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_LOG))
+                .group("abyssal_mangrove").save(output);
+        doorBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_DOOR.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS))
+                .group("abyssal_mangrove").save(output);
+        trapdoorBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_TRAPDOOR.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS))
+                .group("abyssal_mangrove").save(output);
+        trapdoorBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_TRAPDOOR.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_LOG))
+                .group("abyssal_mangrove").save(output);
+        buttonBuilder(JacesMMBlocks.ABYSSAL_MANGROVE_BUTTON.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS))
+                .group("abyssal_mangrove").save(output);
+        pressurePlate(JacesMMBlocks.ABYSSAL_MANGROVE_PRESSUREPLATE.get(), JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS);
+        signBuilder(JaceMMItems.ABYSSAL_MANGROVE_SIGN.get(), Ingredient.of(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()), has(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get()))
+                .save(output);
+        hangingSignBuilder(JaceMMItems.ABYSSAL_MANGROVE_HANGING_SIGN.get(), Ingredient.of(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get(), JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_WOOD.get()))
+                .unlockedBy(getHasName(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get()), has(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get()))
+                .save(output);
+
         // Agrabah Cedar
         woodFromLogs(JacesMMBlocks.AGRABAH_CEDAR_WOOD, JacesMMBlocks.AGRABAH_CEDAR_LOG);
         woodFromLogs(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG, JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_LOG);

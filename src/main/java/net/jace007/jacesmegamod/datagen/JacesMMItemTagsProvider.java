@@ -34,7 +34,6 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ATOWN_TRUMPHWOOD_WOOD.asItem()));
         tag(ItemTags.SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.ATOWN_TRUMPHWOOD_SIGN.asItem()));
-
         tag(ItemTags.HANGING_SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.ATOWN_TRUMPHWOOD_HANGING_SIGN.asItem()));
 
@@ -53,7 +52,6 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AARON_MULBERRY_WOOD.asItem()));
         tag(ItemTags.SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.AARON_MULBERRY_SIGN.asItem()));
-
         tag(ItemTags.HANGING_SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.AARON_MULBERRY_HANGING_SIGN.get()));
 
@@ -72,9 +70,27 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ABBY_CHERRY_WOOD.asItem()));
         tag(ItemTags.SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.ABBY_CHERRY_SIGN.asItem()));
-
         tag(ItemTags.HANGING_SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.ABBY_CHERRY_HANGING_SIGN.get()));
+
+        //Abyssal Mangrove
+        tag(ItemTags.PLANKS)
+                .add(JaceMMItems.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.asItem()));
+        tag(ItemTags.LOGS_THAT_BURN)
+                .add(JaceMMItems.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_WOOD.asItem()));
+        tag(JacesMMTags.Items.ABYSSAL_MANGROVE_LOGS)
+                .add(JaceMMItems.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.asItem()))
+                .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_WOOD.asItem()));
+        tag(ItemTags.SIGNS)
+                .add(JaceMMItems.getRK(JaceMMItems.ABYSSAL_MANGROVE_SIGN.asItem()));
+        tag(ItemTags.HANGING_SIGNS)
+                .add(JaceMMItems.getRK(JaceMMItems.ABYSSAL_MANGROVE_HANGING_SIGN.get()));
+
 
         // Agrabah Cedar
         tag(ItemTags.PLANKS)
@@ -91,7 +107,6 @@ public class JacesMMItemTagsProvider extends ItemTagsProvider {
                 .add(JaceMMItems.getRK(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_WOOD.asItem()));
         tag(ItemTags.SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.AGRABAH_CEDAR_SIGN.asItem()));
-
         tag(ItemTags.HANGING_SIGNS)
                 .add(JaceMMItems.getRK(JaceMMItems.AGRABAH_CEDAR_HANGING_SIGN.get()));
 

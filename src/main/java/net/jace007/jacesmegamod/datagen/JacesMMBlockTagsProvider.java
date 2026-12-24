@@ -168,6 +168,56 @@ public class JacesMMBlockTagsProvider extends BlockTagsProvider {
         tag(BlockTags.WALL_HANGING_SIGNS)
                 .add(JacesMMBlocks.getRK(JacesMMBlocks.ABBY_CHERRY_WALL_HANGING_SIGN.get()));
 
+        //Abyssal Mangrove
+        tag(BlockTags.STAIRS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_STAIRS.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_STAIRS.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_STAIRS.get()));
+        tag(BlockTags.WOODEN_STAIRS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_STAIRS.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_STAIRS.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_STAIRS.get()));
+        tag(BlockTags.SLABS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_SLAB.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_SLAB.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_SLAB.get()));
+        tag(BlockTags.WOODEN_SLABS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_SLAB.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_SLAB.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_SLAB.get()));
+        tag(BlockTags.PRESSURE_PLATES)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_PRESSUREPLATE.get()));
+        tag(BlockTags.WOODEN_PRESSURE_PLATES)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_PRESSUREPLATE.get()));
+        tag(BlockTags.BUTTONS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_BUTTON.get()));
+        tag(BlockTags.WOODEN_BUTTONS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_BUTTON.get()));
+        tag(BlockTags.FENCES)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE.get()));
+        tag(BlockTags.WOODEN_FENCES)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE.get()));
+        tag(BlockTags.FENCE_GATES)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE_GATE.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE_GATE.get()));
+        tag(BlockTags.LEAVES)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LEAVES.get()));
+        tag(BlockTags.PREVENTS_NEARBY_LEAF_DECAY)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get()))
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_WOOD.get()));
+        tag(BlockTags.STANDING_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_SIGN.get()));
+        tag(BlockTags.WALL_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_WALL_SIGN.get()));
+        tag(BlockTags.CEILING_HANGING_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_HANGING_SIGN.get()));
+        tag(BlockTags.WALL_HANGING_SIGNS)
+                .add(JacesMMBlocks.getRK(JacesMMBlocks.ABYSSAL_MANGROVE_WALL_HANGING_SIGN.get()));
+
         // Agrabah Cedar
         tag(BlockTags.STAIRS)
                 .add(JacesMMBlocks.getRK(JacesMMBlocks.AGRABAH_CEDAR_STAIRS.get()))

@@ -26,8 +26,16 @@ public class JacesMMDataMapProvider extends DataMapProvider {
         builder(NeoForgeDataMaps.STRIPPABLES)
                 .add(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG, new Strippable(JacesMMBlocks.ATOWN_TRUMPHWOOD_LOG.get()), false)
                 .add(JacesMMBlocks.ATOWN_TRUMPHWOOD_WOOD, new Strippable(JacesMMBlocks.ATOWN_TRUMPHWOOD_WOOD.get()), false)
+
                 .add(JacesMMBlocks.AARON_MULBERRY_LOG, new Strippable(JacesMMBlocks.AARON_MULBERRY_LOG.get()), false)
                 .add(JacesMMBlocks.AARON_MULBERRY_WOOD, new Strippable(JacesMMBlocks.AARON_MULBERRY_WOOD.get()), false)
+
+                .add(JacesMMBlocks.ABBY_CHERRY_LOG, new Strippable(JacesMMBlocks.ABBY_CHERRY_LOG.get()), false)
+                .add(JacesMMBlocks.ABBY_CHERRY_WOOD, new Strippable(JacesMMBlocks.ABBY_CHERRY_WOOD.get()), false)
+
+                .add(JacesMMBlocks.ABYSSAL_MANGROVE_LOG, new Strippable(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()), false)
+                .add(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD, new Strippable(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD.get()), false)
+
                 .add(JacesMMBlocks.AGRABAH_CEDAR_LOG, new Strippable(JacesMMBlocks.AGRABAH_CEDAR_LOG.get()), false)
                 .add(JacesMMBlocks.AGRABAH_CEDAR_WOOD, new Strippable(JacesMMBlocks.STRIPPED_AGRABAH_CEDAR_WOOD.get()), false);
 

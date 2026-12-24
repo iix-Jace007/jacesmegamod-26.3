@@ -33,6 +33,8 @@ public class JacesMMFeatures {
     public static final ResourceKey<Feature>
             ABBY_CHERRY_KEY = registerKey("abby_cherry");
     public static final ResourceKey<Feature>
+            ABYSSAL_MANGROVE_KEY = registerKey("abyssal_mangrove");
+    public static final ResourceKey<Feature>
             AGRABAH_CEDAR_KEY = registerKey("agrabah_cedar");
 
 
@@ -68,6 +70,14 @@ public class JacesMMFeatures {
                 BlockStateProvider.of(JacesMMBlocks.ABBY_CHERRY_LOG.get()),
                 new StraightTrunkPlacer(6, 0, 0),
                 BlockStateProvider.of(JacesMMBlocks.ABBY_CHERRY_LEAVES.get()),
+                new JacesMMNarrowFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2)),
+                new TwoLayersFeatureSize(1, 0, 2),
+                BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());
+
+        context.register(ABYSSAL_MANGROVE_KEY, new TreeFeature.Builder(
+                BlockStateProvider.of(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get()),
+                new StraightTrunkPlacer(6, 0, 0),
+                BlockStateProvider.of(JacesMMBlocks.ABYSSAL_MANGROVE_LEAVES.get()),
                 new JacesMMNarrowFoliagePlacer(ConstantInt.of(3), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.holderOf(Blocks.GRASS_BLOCK)).build());

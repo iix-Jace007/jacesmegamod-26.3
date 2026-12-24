@@ -23,7 +23,6 @@ public class JacesMMEntities {
             registerBoat("atown_trumphwood_boat",
                     (type, level) -> new Boat(type, level,
                             () -> JaceMMItems.ATOWN_TRUMPHWOOD_BOAT.get()));
-
     public static final DeferredHolder<EntityType<?>, EntityType<ChestBoat>> ATOWN_TRUMPHWOOD_CHEST_BOAT =
             registerChestBoat("atown_trumphwood_chest_boat",
                     (type, level) -> new ChestBoat(type, level,
@@ -34,11 +33,30 @@ public class JacesMMEntities {
             registerBoat("aaron_mulberry_boat",
                     (type, level) -> new Boat(type, level,
                             () -> JaceMMItems.AARON_MULBERRY_BOAT.get()));
-
     public static final DeferredHolder<EntityType<?>, EntityType<ChestBoat>> AARON_MULBERRY_CHEST_BOAT =
             registerChestBoat("aaron_mulberry_chest_boat",
                     (type, level) -> new ChestBoat(type, level,
                             () -> JaceMMItems.AARON_MULBERRY_CHEST_BOAT.get()));
+
+    // Abby Cherry
+    public static final DeferredHolder<EntityType<?>, EntityType<Boat>> ABBY_CHERRY_BOAT =
+            registerBoat("abby_cherry_boat",
+                    (type, level) -> new Boat(type, level,
+                            () -> JaceMMItems.ABBY_CHERRY_BOAT.get()));
+    public static final DeferredHolder<EntityType<?>, EntityType<ChestBoat>> ABBY_CHERRY_CHEST_BOAT =
+            registerChestBoat("abby_cherry_chest_boat",
+                    (type, level) -> new ChestBoat(type, level,
+                            () -> JaceMMItems.ABBY_CHERRY_CHEST_BOAT.get()));
+
+    // Abyssal Mangrove
+    public static final DeferredHolder<EntityType<?>, EntityType<Boat>> ABYSSAL_MANGROVE_BOAT =
+            registerBoat("abyssal_mangrove_boat",
+                    (type, level) -> new Boat(type, level,
+                            () -> JaceMMItems.ABYSSAL_MANGROVE_BOAT.get()));
+    public static final DeferredHolder<EntityType<?>, EntityType<ChestBoat>> ABYSSAL_MANGROVE_CHEST_BOAT =
+            registerChestBoat("abyssal_mangrove_chest_boat",
+                    (type, level) -> new ChestBoat(type, level,
+                            () -> JaceMMItems.ABYSSAL_MANGROVE_CHEST_BOAT.get()));
 
     // Agrabah Cedar
     public static final DeferredHolder<EntityType<?>, EntityType<Boat>> AGRABAH_CEDAR_BOAT =

@@ -17,6 +17,11 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/abyssal_mangrove_sign",
+      "sprite": "jacesmegamod:block/abyssal_mangrove_sign"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "jacesmegamod:entity/sign/agrabah_cedar_sign",
       "sprite": "jacesmegamod:block/agrabah_cedar_sign"
     },
@@ -34,6 +39,11 @@
       "type": "minecraft:single",
       "resource": "jacesmegamod:entity/sign/hanging/abby_cherry_hanging_sign",
       "sprite": "jacesmegamod:block/abby_cherry_hanging_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "jacesmegamod:entity/sign/hanging/abyssal_mangrove_hanging_sign",
+      "sprite": "jacesmegamod:block/abyssal_mangrove_hanging_sign"
     },
     {
       "type": "minecraft:single",

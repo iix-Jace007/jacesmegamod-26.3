@@ -369,6 +369,116 @@ public class JacesMMBlocks {
                             JacesMMWoodTypes.ABBY_CHERRY, properties),
                     properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN));
     //Abyssal Mangrove
+    public static final DeferredBlock<Block> ABYSSAL_MANGROVE_LOG  =
+            registerBlock("abyssal_mangrove_log",
+                    JacesFRPBlock::new,
+                    properties -> (BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+    public static final DeferredBlock<Block> STRIPPED_ABYSSAL_MANGROVE_LOG =
+            registerBlock("stripped_abyssal_mangrove_log",
+                    JacesFRPBlock::new,
+                    properties -> (BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG)));
+    public static final DeferredBlock<Block> ABYSSAL_MANGROVE_WOOD =
+            registerBlock("abyssal_mangrove_wood",
+                    JacesFRPBlock::new,
+                    properties -> (BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)));
+    public static final DeferredBlock<Block> STRIPPED_ABYSSAL_MANGROVE_WOOD =
+            registerBlock("stripped_abyssal_mangrove_wood",
+                    JacesFRPBlock::new,
+                    properties -> (BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_WOOD)));
+    public static final DeferredBlock<Block> ABYSSAL_MANGROVE_PLANKS =
+            registerBlock("abyssal_mangrove_planks",
+                    JacesMMPlanks::new,
+                    properties -> (BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)));
+    public static final DeferredBlock<StairBlock> ABYSSAL_MANGROVE_STAIRS =
+            registerBlock("abyssal_mangrove_stairs",
+                    properties -> new StairBlock(ABYSSAL_MANGROVE_PLANKS.get().defaultBlockState(), properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS));
+    public static final DeferredBlock<StairBlock> ABYSSAL_MANGROVE_LOG_STAIRS =
+            registerBlock("abyssal_mangrove_log_stairs",
+                    properties -> new StairBlock(ABYSSAL_MANGROVE_LOG.get().defaultBlockState(), properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS));
+    public static final DeferredBlock<StairBlock> STRIPPED_ABYSSAL_MANGROVE_LOG_STAIRS =
+            registerBlock("stripped_abyssal_mangrove_log_stairs",
+                    properties -> new StairBlock(STRIPPED_ABYSSAL_MANGROVE_LOG.get().defaultBlockState(), properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS));
+    public static final DeferredBlock<SlabBlock> ABYSSAL_MANGROVE_SLAB =
+            registerBlock("abyssal_mangrove_slab", SlabBlock::new,
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB));
+    public static final DeferredBlock<SlabBlock> ABYSSAL_MANGROVE_LOG_SLAB =
+            registerBlock("abyssal_mangrove_log_slab", SlabBlock::new,
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB));
+    public static final DeferredBlock<SlabBlock> STRIPPED_ABYSSAL_MANGROVE_LOG_SLAB =
+            registerBlock("stripped_abyssal_mangrove_log_slab", SlabBlock::new,
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB));
+    public static final DeferredBlock<FenceBlock> ABYSSAL_MANGROVE_FENCE =
+            registerBlock("abyssal_mangrove_fence", FenceBlock::new,
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE));
+    public static final DeferredBlock<FenceBlock> ABYSSAL_MANGROVE_LOG_FENCE =
+            registerBlock("abyssal_mangrove_log_fence", FenceBlock::new,
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE));
+    public static final DeferredBlock<FenceGateBlock> ABYSSAL_MANGROVE_FENCE_GATE =
+            registerBlock("abyssal_mangrove_fence_gate",
+                    properties -> new FenceGateBlock(WoodType.OAK, properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE));
+    public static final DeferredBlock<FenceGateBlock> ABYSSAL_MANGROVE_LOG_FENCE_GATE =
+            registerBlock("abyssal_mangrove_log_fence_gate",
+                    properties -> new FenceGateBlock(WoodType.OAK, properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE));
+    public static final DeferredBlock<DoorBlock> ABYSSAL_MANGROVE_DOOR =
+            registerBlock("abyssal_mangrove_door",
+                    properties -> new DoorBlock(BlockSetType.OAK, properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_DOOR));
+    public static final DeferredBlock<TrapDoorBlock> ABYSSAL_MANGROVE_TRAPDOOR =
+            registerBlock("abyssal_mangrove_trapdoor",
+                    properties -> new TrapDoorBlock(BlockSetType.OAK, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_TRAPDOOR));
+    public static final DeferredBlock<TrapDoorBlock> ABYSSAL_MANGROVE_LOG_TRAPDOOR =
+            registerBlock("abyssal_mangrove_log_trapdoor",
+                    properties -> new TrapDoorBlock(BlockSetType.OAK, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_TRAPDOOR));
+    public static final DeferredBlock<ButtonBlock> ABYSSAL_MANGROVE_BUTTON =
+            registerBlock("abyssal_mangrove_button",
+                    properties -> new ButtonBlock(BlockSetType.OAK, 15, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_BUTTON));
+    public static final DeferredBlock<PressurePlateBlock> ABYSSAL_MANGROVE_PRESSUREPLATE =
+            registerBlock("abyssal_mangrove_pressureplate",
+                    properties -> new PressurePlateBlock(BlockSetType.OAK, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PRESSURE_PLATE));
+    public static final DeferredBlock<Block> ABYSSAL_MANGROVE_LEAVES =
+            registerBlock("abyssal_mangrove_leaves",properties -> new JacesMMLeaves(
+                            0.01f, ParticleTypes.CHERRY_LEAVES, properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES));
+    public static final DeferredBlock<Block> ABYSSAL_MANGROVE_SAPLING =
+            registerBlock("abyssal_mangrove_sapling",
+                    properties -> new SaplingBlock(JacesMMTreeGrower.ABYSSAL_MANGROVE, properties),
+                    p -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING));
+    public static final DeferredBlock<FlowerPotBlock> POTTED_ABYSSAL_MANGROVE_SAPLING =
+            registerBlock("potted_abyssal_mangrove_sapling",
+                    properties -> new FlowerPotBlock(
+                            () -> (FlowerPotBlock) Blocks.FLOWER_POT,
+                            ABYSSAL_MANGROVE_SAPLING, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_OAK_SAPLING));
+    public static final DeferredBlock<StandingSignBlock> ABYSSAL_MANGROVE_SIGN =
+            BLOCKS.registerBlock("abyssal_mangrove_sign",
+                    properties -> new StandingSignBlock(
+                            JacesMMWoodTypes.ABYSSAL_MANGROVE, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN));
+    public static final DeferredBlock<WallSignBlock> ABYSSAL_MANGROVE_WALL_SIGN =
+            BLOCKS.registerBlock("abyssal_mangrove_wall_sign",
+                    properties -> new WallSignBlock(
+                            JacesMMWoodTypes.ABYSSAL_MANGROVE, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN));
+    public static final DeferredBlock<CeilingHangingSignBlock> ABYSSAL_MANGROVE_HANGING_SIGN =
+            BLOCKS.registerBlock("abyssal_mangrove_hanging_sign",
+                    properties -> new CeilingHangingSignBlock(
+                            JacesMMWoodTypes.ABYSSAL_MANGROVE, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN));
+    public static final DeferredBlock<WallHangingSignBlock> ABYSSAL_MANGROVE_WALL_HANGING_SIGN =
+            BLOCKS.registerBlock("abyssal_mangrove_wall_hanging_sign",
+                    properties -> new WallHangingSignBlock(
+                            JacesMMWoodTypes.ABYSSAL_MANGROVE, properties),
+                    properties -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN));
+
     //Abyssmaw Deepwood
     //Ace Blackwood
     //Adrian Sycamore

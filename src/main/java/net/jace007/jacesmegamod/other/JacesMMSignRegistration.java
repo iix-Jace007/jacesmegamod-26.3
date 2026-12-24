@@ -12,12 +12,24 @@ public class JacesMMSignRegistration {
         // Regular signs
         event.modify(
                 BlockEntityTypes.SIGN,
+
+                // A-Town Trumphwood
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_SIGN.get(),
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_SIGN.get(),
+
+                // Aaron Mulberry
                 JacesMMBlocks.AARON_MULBERRY_SIGN.get(),
                 JacesMMBlocks.AARON_MULBERRY_WALL_SIGN.get(),
+
+                // Abby Cherry
                 JacesMMBlocks.ABBY_CHERRY_SIGN.get(),
                 JacesMMBlocks.ABBY_CHERRY_WALL_SIGN.get(),
+
+                // Abyssal Mangrove
+                JacesMMBlocks.ABYSSAL_MANGROVE_SIGN.get(),
+                JacesMMBlocks.ABYSSAL_MANGROVE_WALL_SIGN.get(),
+
+                // Agrabah Cedar
                 JacesMMBlocks.AGRABAH_CEDAR_SIGN.get(),
                 JacesMMBlocks.AGRABAH_CEDAR_WALL_SIGN.get()
         );
@@ -25,12 +37,24 @@ public class JacesMMSignRegistration {
         // Hanging signs
         event.modify(
                 BlockEntityTypes.HANGING_SIGN,
+
+                // A-Town Trumphwood
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_HANGING_SIGN.get(),
                 JacesMMBlocks.ATOWN_TRUMPHWOOD_WALL_HANGING_SIGN.get(),
+
+                // Aaron Mulberry
                 JacesMMBlocks.AARON_MULBERRY_HANGING_SIGN.get(),
                 JacesMMBlocks.AARON_MULBERRY_WALL_HANGING_SIGN.get(),
+
+                // Abby Cherry
                 JacesMMBlocks.ABBY_CHERRY_HANGING_SIGN.get(),
                 JacesMMBlocks.ABBY_CHERRY_WALL_HANGING_SIGN.get(),
+
+                // Abyssal Mangrove
+                JacesMMBlocks.ABYSSAL_MANGROVE_HANGING_SIGN.get(),
+                JacesMMBlocks.ABYSSAL_MANGROVE_WALL_HANGING_SIGN.get(),
+
+                // Agrabah Cedar
                 JacesMMBlocks.AGRABAH_CEDAR_HANGING_SIGN.get(),
                 JacesMMBlocks.AGRABAH_CEDAR_WALL_HANGING_SIGN.get()
 

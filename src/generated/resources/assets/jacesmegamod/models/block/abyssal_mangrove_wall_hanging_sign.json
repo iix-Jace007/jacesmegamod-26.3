@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_wall_hanging_sign",
+  "textures": {
+    "all": "jacesmegamod:block/abyssal_mangrove_hanging_sign",
+    "particle": "jacesmegamod:block/abyssal_mangrove_hanging_sign"
+  }
+}

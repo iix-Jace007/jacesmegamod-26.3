@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "abyssal_mangrove",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "jacesmegamod:abyssal_mangrove_log"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "jacesmegamod:abyssal_mangrove_log_fence_gate"
+  }
+}

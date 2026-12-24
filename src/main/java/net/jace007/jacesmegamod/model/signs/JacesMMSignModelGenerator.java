@@ -38,6 +38,14 @@ public class JacesMMSignModelGenerator {
                 JacesMMBlocks.ABBY_CHERRY_HANGING_SIGN.get(),
                 JacesMMBlocks.ABBY_CHERRY_WALL_HANGING_SIGN.get());
 
+        // Abyssal Mangrove
+        registerSignModels(
+                blockModels,
+                JacesMMBlocks.ABYSSAL_MANGROVE_SIGN.get(),
+                JacesMMBlocks.ABYSSAL_MANGROVE_WALL_SIGN.get(),
+                JacesMMBlocks.ABYSSAL_MANGROVE_HANGING_SIGN.get(),
+                JacesMMBlocks.ABYSSAL_MANGROVE_WALL_HANGING_SIGN.get());
+
         // Agrabah Cedar
         registerSignModels(
                 blockModels,
@@ -106,43 +114,43 @@ public class JacesMMSignModelGenerator {
         // Hanging sign
         var hanging0 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_0", ModelTemplates.HANGING_SIGN_ROT_0,
+                        hangingSign, "_0", JacesMMSignTemplates.HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
         var hanging1 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_1", ModelTemplates.HANGING_SIGN_ROT_1,
+                        hangingSign, "_1", JacesMMSignTemplates.HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
         var hanging2 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_2", ModelTemplates.HANGING_SIGN_ROT_2,
+                        hangingSign, "_2", JacesMMSignTemplates.HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
         var hanging3 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_3", ModelTemplates.HANGING_SIGN_ROT_3,
+                        hangingSign, "_3", JacesMMSignTemplates.HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
         // Attached hanging sign
         var attached0 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_attached_0", ModelTemplates.ATTACHED_HANGING_SIGN_ROT_0,
+                        hangingSign, "_attached_0", JacesMMSignTemplates.ATTACHED_HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
         var attached1 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_attached_1", ModelTemplates.ATTACHED_HANGING_SIGN_ROT_1,
+                        hangingSign, "_attached_1", JacesMMSignTemplates.ATTACHED_HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
         var attached2 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_attached_2", ModelTemplates.ATTACHED_HANGING_SIGN_ROT_2,
+                        hangingSign, "_attached_2", JacesMMSignTemplates.ATTACHED_HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
         var attached3 = BlockModelGenerators.plainVariant(
                 blockModels.createSuffixedVariant(
-                        hangingSign, "_attached_3", ModelTemplates.ATTACHED_HANGING_SIGN_ROT_3,
+                        hangingSign, "_attached_3", JacesMMSignTemplates.ATTACHED_HANGING_SIGN,
                         ignored -> signTexture(hangingSign)));
 
 

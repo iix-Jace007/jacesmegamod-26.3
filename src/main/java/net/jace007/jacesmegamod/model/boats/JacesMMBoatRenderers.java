@@ -22,14 +22,31 @@ public class JacesMMBoatRenderers {
     public static void registerLayerDefinitions(
             EntityRenderersEvent.RegisterLayerDefinitions event) {
 
+        // A-Town Trumphwood
         event.registerLayerDefinition(
                 JacesMMModelLayers.ATOWN_TRUMPHWOOD_BOAT, BoatModel::createBoatModel);
         event.registerLayerDefinition(
                 JacesMMModelLayers.ATOWN_TRUMPHWOOD_CHEST_BOAT, BoatModel::createChestBoatModel);
+
+        // Aaron Mulberry
         event.registerLayerDefinition(
                 JacesMMModelLayers.AARON_MULBERRY_BOAT, BoatModel::createBoatModel);
         event.registerLayerDefinition(
                 JacesMMModelLayers.AARON_MULBERRY_CHEST_BOAT, BoatModel::createChestBoatModel);
+
+        // Abby Cherry
+        event.registerLayerDefinition(
+                JacesMMModelLayers.ABBY_CHERRY_BOAT, BoatModel::createBoatModel);
+        event.registerLayerDefinition(
+                JacesMMModelLayers.ABBY_CHERRY_CHEST_BOAT, BoatModel::createChestBoatModel);
+
+        // Abyssal Mangrove
+        event.registerLayerDefinition(
+                JacesMMModelLayers.ABYSSAL_MANGROVE_BOAT, BoatModel::createBoatModel);
+        event.registerLayerDefinition(
+                JacesMMModelLayers.ABYSSAL_MANGROVE_CHEST_BOAT, BoatModel::createChestBoatModel);
+
+        // Agrabah Cedar
         event.registerLayerDefinition(
                 JacesMMModelLayers.AGRABAH_CEDAR_BOAT, BoatModel::createBoatModel);
         event.registerLayerDefinition(
@@ -56,6 +73,22 @@ public class JacesMMBoatRenderers {
         event.registerEntityRenderer(
                 JacesMMEntities.AARON_MULBERRY_CHEST_BOAT.get(),
                 context -> new BoatRenderer(context, JacesMMModelLayers.AARON_MULBERRY_CHEST_BOAT));
+
+        // Abby Cherry
+        event.registerEntityRenderer(
+                JacesMMEntities.ABBY_CHERRY_BOAT.get(),
+                context -> new BoatRenderer(context, JacesMMModelLayers.ABBY_CHERRY_BOAT));
+        event.registerEntityRenderer(
+                JacesMMEntities.ABBY_CHERRY_CHEST_BOAT.get(),
+                context -> new BoatRenderer(context, JacesMMModelLayers.ABBY_CHERRY_CHEST_BOAT));
+
+        // Abyssal Mangrove
+        event.registerEntityRenderer(
+                JacesMMEntities.ABYSSAL_MANGROVE_BOAT.get(),
+                context -> new BoatRenderer(context, JacesMMModelLayers.ABYSSAL_MANGROVE_BOAT));
+        event.registerEntityRenderer(
+                JacesMMEntities.ABYSSAL_MANGROVE_CHEST_BOAT.get(),
+                context -> new BoatRenderer(context, JacesMMModelLayers.ABYSSAL_MANGROVE_CHEST_BOAT));
 
         // Agrabah Cedar
         event.registerEntityRenderer(

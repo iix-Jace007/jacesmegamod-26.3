@@ -17,6 +17,10 @@ public class JacesMMWoodTypes {
             WoodType.register(new WoodType("jacesmegamod:aaron_mulberry",
                     BlockSetType.OAK));
 
+    public static final WoodType ABYSSAL_MANGROVE    =
+            WoodType.register(new WoodType("jacesmegamod:abyssal_mangrove",
+                    BlockSetType.OAK));
+
     public static final WoodType AGRABAH_CEDAR =
             WoodType.register(new WoodType("jacesmegamod:agrabah_cedar",
                     BlockSetType.OAK));

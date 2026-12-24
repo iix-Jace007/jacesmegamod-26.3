@@ -34,6 +34,9 @@ public class JacesMMSpriteSourceProvider extends SpriteSourceProvider {
                 Identifier.fromNamespaceAndPath("jacesmegamod", "entity/sign/abby_cherry_sign"),
                 Optional.of(Identifier.fromNamespaceAndPath("jacesmegamod", "block/abby_cherry_sign"))));
         blocks.addSource(new SingleFile(
+                Identifier.fromNamespaceAndPath("jacesmegamod", "entity/sign/abyssal_mangrove_sign"),
+                Optional.of(Identifier.fromNamespaceAndPath("jacesmegamod", "block/abyssal_mangrove_sign"))));
+        blocks.addSource(new SingleFile(
                 Identifier.fromNamespaceAndPath("jacesmegamod", "entity/sign/agrabah_cedar_sign"),
                 Optional.of(Identifier.fromNamespaceAndPath("jacesmegamod", "block/agrabah_cedar_sign"))));
 
@@ -47,6 +50,9 @@ public class JacesMMSpriteSourceProvider extends SpriteSourceProvider {
         blocks.addSource(new SingleFile(
                 Identifier.fromNamespaceAndPath("jacesmegamod", "entity/sign/hanging/abby_cherry_hanging_sign"),
                 Optional.of(Identifier.fromNamespaceAndPath("jacesmegamod", "block/abby_cherry_hanging_sign"))));
+        blocks.addSource(new SingleFile(
+                Identifier.fromNamespaceAndPath("jacesmegamod", "entity/sign/hanging/abyssal_mangrove_hanging_sign"),
+                Optional.of(Identifier.fromNamespaceAndPath("jacesmegamod", "block/abyssal_mangrove_hanging_sign"))));
         blocks.addSource(new SingleFile(
                 Identifier.fromNamespaceAndPath("jacesmegamod", "entity/sign/hanging/agrabah_cedar_hanging_sign"),
                 Optional.of(Identifier.fromNamespaceAndPath("jacesmegamod", "block/agrabah_cedar_hanging_sign"))));

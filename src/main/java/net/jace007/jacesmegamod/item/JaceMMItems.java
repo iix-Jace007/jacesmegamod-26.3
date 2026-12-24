@@ -20,6 +20,7 @@ public class JaceMMItems {
     //public static final DeferredItem<Item> GOTHITE_INGOT = ITEMS.registerSimpleItem("gothite_ingot");
     //public static final DeferredItem<Item> BALLOONITE = ITEMS.registerSimpleItem("balloonite");
 
+    // A-Town Trumphwood
     public static final DeferredItem<StandingAndWallBlockItem> ATOWN_TRUMPHWOOD_SIGN =
             ITEMS.registerItem("atown_trumphwood_sign",
                     properties -> new StandingAndWallBlockItem(
@@ -43,6 +44,7 @@ public class JaceMMItems {
                     properties -> new BoatItem(
                             JacesMMEntities.ATOWN_TRUMPHWOOD_CHEST_BOAT.get(), properties));
 
+    // Aaron Mulberry
     public static final DeferredItem<StandingAndWallBlockItem> AARON_MULBERRY_SIGN =
             ITEMS.registerItem("aaron_mulberry_sign",
                     properties -> new StandingAndWallBlockItem(
@@ -60,12 +62,12 @@ public class JaceMMItems {
             ITEMS.registerItem("aaron_mulberry_boat",
                     properties -> new BoatItem(
                             JacesMMEntities.AARON_MULBERRY_BOAT.get(), properties));
-
     public static final DeferredItem<BoatItem> AARON_MULBERRY_CHEST_BOAT =
             ITEMS.registerItem("aaron_mulberry_chest_boat",
                     properties -> new BoatItem(
                             JacesMMEntities.AARON_MULBERRY_CHEST_BOAT.get(), properties));
 
+    // Abby Cherry
     public static final DeferredItem<StandingAndWallBlockItem> ABBY_CHERRY_SIGN =
             ITEMS.registerItem("abby_cherry_sign",
                     properties -> new StandingAndWallBlockItem(
@@ -79,7 +81,39 @@ public class JaceMMItems {
                             JacesMMBlocks.ABBY_CHERRY_HANGING_SIGN.get(),
                             JacesMMBlocks.ABBY_CHERRY_WALL_HANGING_SIGN.get(),
                             properties));
+    public static final DeferredItem<BoatItem> ABBY_CHERRY_BOAT =
+            ITEMS.registerItem("abby_cherry_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.ABBY_CHERRY_BOAT.get(), properties));
+    public static final DeferredItem<BoatItem> ABBY_CHERRY_CHEST_BOAT =
+            ITEMS.registerItem("abby_cherry_chest_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.ABBY_CHERRY_CHEST_BOAT.get(), properties));
 
+    // Abyssal Mangrove
+    public static final DeferredItem<StandingAndWallBlockItem> ABYSSAL_MANGROVE_SIGN =
+            ITEMS.registerItem("abyssal_mangrove_sign",
+                    properties -> new StandingAndWallBlockItem(
+                            JacesMMBlocks.ABYSSAL_MANGROVE_SIGN.get(),
+                            JacesMMBlocks.ABYSSAL_MANGROVE_WALL_SIGN.get(),
+                            Direction.DOWN,
+                            properties));
+    public static final DeferredItem<HangingSignItem> ABYSSAL_MANGROVE_HANGING_SIGN =
+            ITEMS.registerItem("abyssal_mangrove_hanging_sign",
+                    properties -> new HangingSignItem(
+                            JacesMMBlocks.ABYSSAL_MANGROVE_HANGING_SIGN.get(),
+                            JacesMMBlocks.ABYSSAL_MANGROVE_WALL_HANGING_SIGN.get(),
+                            properties));
+    public static final DeferredItem<BoatItem> ABYSSAL_MANGROVE_BOAT =
+            ITEMS.registerItem("abyssal_mangrove_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.ABYSSAL_MANGROVE_BOAT.get(), properties));
+    public static final DeferredItem<BoatItem> ABYSSAL_MANGROVE_CHEST_BOAT =
+            ITEMS.registerItem("abyssal_mangrove_chest_boat",
+                    properties -> new BoatItem(
+                            JacesMMEntities.ABYSSAL_MANGROVE_CHEST_BOAT.get(), properties));
+
+    // Agrabah Cedar
     public static final DeferredItem<StandingAndWallBlockItem> AGRABAH_CEDAR_SIGN =
             ITEMS.registerItem("agrabah_cedar_sign",
                     properties -> new StandingAndWallBlockItem(

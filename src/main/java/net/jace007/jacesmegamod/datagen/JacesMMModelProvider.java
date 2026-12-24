@@ -144,10 +144,49 @@ public class JacesMMModelProvider extends ModelProvider {
                 .fenceGate(JacesMMBlocks.ABBY_CHERRY_FENCE_GATE.get())
                 .door(JacesMMBlocks.ABBY_CHERRY_DOOR.get())
                 .trapdoor(JacesMMBlocks.ABBY_CHERRY_TRAPDOOR.get());
-        generateBoatItem(itemModels, JaceMMItems.AGRABAH_CEDAR_BOAT.get(),
-                "item/boat/agrabah_cedar", false);
-        generateBoatItem(itemModels, JaceMMItems.AGRABAH_CEDAR_CHEST_BOAT.get(),
-                "item/chest_boat/agrabah_cedar", true);
+        generateBoatItem(itemModels, JaceMMItems.ABBY_CHERRY_BOAT.get(),
+                "item/boat/abby_cherry", false);
+        generateBoatItem(itemModels, JaceMMItems.ABBY_CHERRY_CHEST_BOAT.get(),
+                "item/chest_boat/abby_cherry", true);
+
+        //Abyssal Mangrove
+        blockModels.createTintedLeaves(
+                JacesMMBlocks.ABYSSAL_MANGROVE_LEAVES.get(), TexturedModel.LEAVES, -1);
+        blockModels.createPlantWithDefaultItem(
+                JacesMMBlocks.ABYSSAL_MANGROVE_SAPLING.get(), JacesMMBlocks.POTTED_ABYSSAL_MANGROVE_SAPLING.get(),
+                BlockModelGenerators.PlantType.NOT_TINTED);
+        itemModels.generateFlatItem(
+                JacesMMBlocks.ABYSSAL_MANGROVE_HANGING_SIGN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(
+                JacesMMBlocks.ABYSSAL_MANGROVE_SIGN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        blockModels.woodProvider(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get())
+                .logWithHorizontal(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get())
+                .wood(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD.get());
+        blockModels.woodProvider(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get())
+                .logWithHorizontal(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get())
+                .wood(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_WOOD.get());
+        blockModels.familyWithExistingFullBlock(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get())
+                .stairs(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_STAIRS.get())
+                .slab(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_SLAB.get())
+                .fence(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE.get())
+                .fenceGate(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE_GATE.get())
+                .trapdoor(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_TRAPDOOR.get());
+        blockModels.familyWithExistingFullBlock(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get())
+                .stairs(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_STAIRS.get())
+                .slab(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_SLAB.get());
+        blockModels.family(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get())
+                .stairs(JacesMMBlocks.ABYSSAL_MANGROVE_STAIRS.get())
+                .slab(JacesMMBlocks.ABYSSAL_MANGROVE_SLAB.get())
+                .pressurePlate(JacesMMBlocks.ABYSSAL_MANGROVE_PRESSUREPLATE.get())
+                .button(JacesMMBlocks.ABYSSAL_MANGROVE_BUTTON.get())
+                .fence(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE.get())
+                .fenceGate(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE_GATE.get())
+                .door(JacesMMBlocks.ABYSSAL_MANGROVE_DOOR.get())
+                .trapdoor(JacesMMBlocks.ABYSSAL_MANGROVE_TRAPDOOR.get());
+        generateBoatItem(itemModels, JaceMMItems.ABYSSAL_MANGROVE_BOAT.get(),
+                "item/boat/abyssal_mangrove", false);
+        generateBoatItem(itemModels, JaceMMItems.ABYSSAL_MANGROVE_CHEST_BOAT.get(),
+                "item/chest_boat/abyssal_mangrove", true);
 
         // Agrabah Cedar
         blockModels.createTintedLeaves(
@@ -183,6 +222,10 @@ public class JacesMMModelProvider extends ModelProvider {
                 .fenceGate(JacesMMBlocks.AGRABAH_CEDAR_FENCE_GATE.get())
                 .door(JacesMMBlocks.AGRABAH_CEDAR_DOOR.get())
                 .trapdoor(JacesMMBlocks.AGRABAH_CEDAR_TRAPDOOR.get());
+        generateBoatItem(itemModels, JaceMMItems.AGRABAH_CEDAR_BOAT.get(),
+                "item/boat/agrabah_cedar", false);
+        generateBoatItem(itemModels, JaceMMItems.AGRABAH_CEDAR_CHEST_BOAT.get(),
+                "item/chest_boat/agrabah_cedar", true);
 
         /* signs */
         JacesMMSignModelGenerator.register(blockModels);

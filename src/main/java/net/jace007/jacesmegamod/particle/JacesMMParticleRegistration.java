@@ -25,6 +25,11 @@ public class JacesMMParticleRegistration {
                         sprites, 3.0F));
 
         event.registerSpriteSet(
+                JacesMMParticleTypes.ABYSSAL_MANGROVE_LEAF.get(),
+                sprites -> new JacesMMFallingLeavesParticle.Provider(
+                        sprites, 3.0F));
+
+        event.registerSpriteSet(
                 JacesMMParticleTypes.AGRABAH_CEDAR_LEAF.get(),
                 sprites -> new JacesMMFallingLeavesParticle.Provider(
                         sprites, 3.0F));

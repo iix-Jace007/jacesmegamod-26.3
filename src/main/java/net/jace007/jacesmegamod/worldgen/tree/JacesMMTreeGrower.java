@@ -29,6 +29,14 @@ public class JacesMMTreeGrower {
                     WeightedList.of(JacesMMFeatures.ABBY_CHERRY_KEY),
                     WeightedList.of(),
                     WeightedList.of(),
+
+                    null);
+    public static final TreeGrower ABYSSAL_MANGROVE =
+            new TreeGrower(
+                    JacesMegaMod.MOD_ID + ":abyssal_mangrove",
+                    WeightedList.of(JacesMMFeatures.ABBY_CHERRY_KEY),
+                    WeightedList.of(),
+                    WeightedList.of(),
                     null);
     public static final TreeGrower AGRABAH_CEDAR =
             new TreeGrower(

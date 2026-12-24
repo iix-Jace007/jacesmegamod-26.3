@@ -30,6 +30,11 @@ public class JacesMMParticleTypes {
                     "abby_cherry_leaf",
                     () -> new SimpleParticleType(false));
 
+    public static final Supplier<SimpleParticleType> ABYSSAL_MANGROVE_LEAF =
+            PARTICLE_TYPES.register(
+                    "abyssal_mangrove_leaf",
+                    () -> new SimpleParticleType(false));
+
     public static final Supplier<SimpleParticleType> AGRABAH_CEDAR_LEAF =
             PARTICLE_TYPES.register(
                     "agrabah_cedar_leaf",

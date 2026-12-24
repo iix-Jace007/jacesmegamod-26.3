@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "abyssal_mangrove",
+  "key": {
+    "#": "jacesmegamod:stripped_abyssal_mangrove_log"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "jacesmegamod:stripped_abyssal_mangrove_log_stairs"
+  }
+}

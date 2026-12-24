@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "abyssal_mangrove",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "jacesmegamod:abyssal_mangrove_planks"
+  },
+  "pattern": [
+    "W#W",
+    "W#W"
+  ],
+  "result": {
+    "count": 3,
+    "id": "jacesmegamod:abyssal_mangrove_fence"
+  }
+}

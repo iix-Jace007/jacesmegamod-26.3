@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "abyssal_mangrove",
+  "ingredients": [
+    "jacesmegamod:abyssal_mangrove_planks"
+  ],
+  "result": {
+    "id": "jacesmegamod:abyssal_mangrove_button"
+  }
+}

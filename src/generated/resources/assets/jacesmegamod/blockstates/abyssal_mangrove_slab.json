@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "jacesmegamod:block/abyssal_mangrove_slab"
+    },
+    "type=double": {
+      "model": "jacesmegamod:block/abyssal_mangrove_planks"
+    },
+    "type=top": {
+      "model": "jacesmegamod:block/abyssal_mangrove_slab_top"
+    }
+  }
+}

@@ -122,6 +122,40 @@ public class JacesMMBlockLootTableProvider extends BlockLootSubProvider {
                 JacesMMBlocks.ABBY_CHERRY_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
         add(JacesMMBlocks.POTTED_ABBY_CHERRY_SAPLING.get(), createPotFlowerItemTable(JacesMMBlocks.ABBY_CHERRY_SAPLING));
 
+        //Abyssal Mangrove
+        dropOther(JacesMMBlocks.ABYSSAL_MANGROVE_SIGN.get(),
+                JaceMMItems.ABYSSAL_MANGROVE_SIGN.get());
+        dropOther(JacesMMBlocks.ABYSSAL_MANGROVE_WALL_SIGN.get(),
+                JaceMMItems.ABYSSAL_MANGROVE_SIGN.get());
+        dropOther(JacesMMBlocks.ABYSSAL_MANGROVE_HANGING_SIGN.get(),
+                JaceMMItems.ABYSSAL_MANGROVE_HANGING_SIGN.get());
+        dropOther(JacesMMBlocks.ABYSSAL_MANGROVE_WALL_HANGING_SIGN.get(),
+                JaceMMItems.ABYSSAL_MANGROVE_HANGING_SIGN.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_STAIRS.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_STAIRS.get());
+        dropSelf(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_STAIRS.get());
+        add(JacesMMBlocks.ABYSSAL_MANGROVE_SLAB.get(), this ::createSlabItemTable);
+        add(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_SLAB.get(), this::createSlabItemTable);
+        add(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG_SLAB.get(), this::createSlabItemTable);
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_PRESSUREPLATE.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_BUTTON.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_FENCE_GATE.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_FENCE_GATE.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_TRAPDOOR.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_LOG_TRAPDOOR.get());
+        add(JacesMMBlocks.ABYSSAL_MANGROVE_DOOR.get(), this::createDoorTable);
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_PLANKS.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_SAPLING.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_LOG.get());
+        dropSelf(JacesMMBlocks.ABYSSAL_MANGROVE_WOOD.get());
+        dropSelf(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_LOG.get());
+        dropSelf(JacesMMBlocks.STRIPPED_ABYSSAL_MANGROVE_WOOD.get());
+        add(JacesMMBlocks.ABYSSAL_MANGROVE_LEAVES.get(), block -> createLeavesDrops(block,
+                JacesMMBlocks.ABYSSAL_MANGROVE_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+        add(JacesMMBlocks.POTTED_ABYSSAL_MANGROVE_SAPLING.get(), createPotFlowerItemTable(JacesMMBlocks.ABYSSAL_MANGROVE_SAPLING));
+
         // Agrabah Cedar
         dropOther(JacesMMBlocks.AGRABAH_CEDAR_SIGN.get(),
                 JaceMMItems.AGRABAH_CEDAR_SIGN.get());
